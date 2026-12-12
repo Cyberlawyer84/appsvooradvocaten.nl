@@ -475,14 +475,20 @@ var POSTS = [
     slug: "waarom-een-mac",
     topic: "achtergrond",
     platform: "Mac",
-    intro: "Ik krijg geregeld de vraag waarom ik mijn praktijk op een Mac voer. Het eerlijke antwoord is een combinatie van rust, veiligheid en samenhang.",
+    intro: "Er staat hier nog een Mac mini uit 2010. Daarnaast een MacBook Air uit 2013. En op een iPad Pro uit 2018 werk ik nog steeds met plezier.",
     type: "blog",
     icon: "icons/apple.png",
-    title: "Waarom een Mac voor de juridische praktijk?",
-    body: `<p>Ik krijg geregeld de vraag waarom ik mijn praktijk op een <a href="https://www.apple.com/mac/">Mac</a> voer. Het eerlijke antwoord is een combinatie van rust, veiligheid en samenhang. Een Mac werkt jarenlang vlot, krijgt lang updates en hangt veel minder vaak vast op precies het verkeerde moment — vlak voor een deadline of ter zitting.</p>
-<p>Voor een advocaat weegt veiligheid zwaar. macOS is van de grond af opgebouwd met beveiliging als uitgangspunt: apps draaien afgeschermd van elkaar, de schijf is standaard versleuteld en Apple verdient zijn geld met hardware in plaats van met jouw gegevens. Die aandacht voor privacy sluit naadloos aan bij het beroepsgeheim.</p>
-<p>Minstens zo belangrijk is hoe prettig het systeem werkt. Apple besteedt enorme aandacht aan detail en bedieningsgemak — niet als opsmuk, maar omdat, in de woorden van Steve Jobs, "design is how it works". Functies die vanzelf op hun plek vallen, schelen je elke dag kleine frustraties. En het ecosysteem maakt het af: wat binnenkomt op je iPhone werk je 's avonds af op je Mac, met je aantekeningen, agenda en contacten overal synchroon.</p>
-<p>Daar komt een nieuwe ontwikkeling bij: veel van de interessantste AI-toepassingen verschijnen tegenwoordig Mac-first, vaak draaiend op de eigen chips van Apple en lokaal op je apparaat — precies wat je wilt als je met vertrouwelijke stukken werkt. Samen met het rijke aanbod aan kleine, doordachte apps dat deze blog laat zien, maakt dat de Mac voor mijn manier van werken de prettigste én veiligste basis. Geen enkel systeem is perfect, maar voor de juridische praktijk komt dit wat mij betreft het dichtst in de buurt.</p>`
+    title: "Waarom een Mac",
+    body: `<p>Er staat hier nog een Mac mini uit 2010. Daarnaast een MacBook Air uit 2013. En op een iPad Pro uit 2018 werk ik nog steeds met plezier. De apparaten gaan langer mee dan je ze redelijkerwijs zult gebruiken.</p>
+<p>Een Mac werkt jarenlang vlot en krijgt lang updates. En hij hangt veel minder vaak vast op precies het verkeerde moment – vlak voor een deadline, of ter zitting.</p>
+<p>Dan de veiligheid. Voor een advocaat weegt die het zwaarst.</p>
+<p>Apps draaien afgeschermd van elkaar. De schijf is standaard versleuteld. En Apple verdient zijn geld met hardware, niet met <em>jouw</em> gegevens. Wie het beroepsgeheim serieus neemt, begint daar.</p>
+<p>Minstens zo belangrijk is hoe prettig het systeem werkt. Apple besteedt enorme aandacht aan detail en bedieningsgemak. Niet als opsmuk. Steve Jobs zei het korter: "design is how it works".</p>
+<p>Functies die vanzelf op hun plek vallen, schelen je elke dag kleine frustraties – en kleine frustraties, elke dag, zijn geen kleine frustraties.</p>
+<p>De apparaten werken naadloos samen. Kopieer een alinea op je iPhone en plak hem op je Mac. De bestanden op het bureaublad van je Mac open je ook op je iPhone en je iPad. Etc.</p>
+<p>Daar is iets nieuws bij gekomen. Veel van de interessantste AI-toepassingen verschijnen tegenwoordig eerst voor de Mac, draaien op Apples eigen chips en blijven lokaal op je apparaat. <em>Lokaal</em> is het woord waar het om gaat. In sommige van mijn eigen tools gebruik ik de lokale AI van Apple, en voor vertrouwelijke informatie is dat een zegen: er gaat niets naar een server van een derde.</p>
+<p>Het bezwaar dat ik van collega's het vaakst hoor: veel mensen gebruiken Windows, het is de standaard. Dat veel mensen Windows gebruiken, klopt. Maar inmiddels gebruiken ook enorm veel mensen een Mac. Als argument gaat "de standaard" al jaren niet meer op.</p>
+<p>Geen enkel systeem is perfect. Voor de juridische praktijk komt dit het dichtst in de buurt.</p>`
   },
 
   {

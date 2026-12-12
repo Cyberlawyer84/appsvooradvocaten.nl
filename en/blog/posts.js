@@ -475,14 +475,20 @@ var POSTS = [
     slug: "why-a-mac",
     topic: "achtergrond",
     platform: "Mac",
-    intro: "I regularly get asked why I run my practice on a Mac. The honest answer is a combination of calm, security and coherence.",
+    intro: "There is still a Mac mini from 2010 here. Next to it, a MacBook Air from 2013. And I still enjoy working on an iPad Pro from 2018.",
     type: "blog",
     icon: "/blog/icons/apple.png",
-    title: "Why a Mac for legal practice?",
-    body: `<p>I regularly get asked why I run my practice on a <a href="https://www.apple.com/mac/">Mac</a>. The honest answer is a combination of calm, security and coherence. A Mac keeps running smoothly for years, gets updates for a long time and hangs far less often at exactly the wrong moment — right before a deadline or in court.</p>
-<p>For a lawyer, security carries a lot of weight. macOS is built from the ground up with security as its starting point: apps run isolated from each other, the disk is encrypted by default and Apple makes its money from hardware rather than from your data. That attention to privacy fits seamlessly with professional confidentiality.</p>
-<p>Just as important is how pleasant the system is to use. Apple pays enormous attention to detail and ease of use — not as decoration, but because, in the words of Steve Jobs, "design is how it works". Features that fall into place on their own save you small frustrations every day. And the ecosystem completes it: what comes in on your iPhone you finish off in the evening on your Mac, with your notes, calendar and contacts in sync everywhere.</p>
-<p>There's a new development on top of this: many of the most interesting AI applications now appear Mac-first, often running on Apple's own chips and locally on your device — exactly what you want when working with confidential documents. Together with the rich selection of small, thoughtful apps this blog highlights, that makes the Mac the most pleasant and secure foundation for the way I work. No system is perfect, but for legal practice this comes closest as far as I'm concerned.</p>`
+    title: "Why a Mac",
+    body: `<p>There is still a Mac mini from 2010 here. Next to it, a MacBook Air from 2013. And I still enjoy working on an iPad Pro from 2018. The devices last longer than you can reasonably expect to use them.</p>
+<p>A Mac stays fast for years and gets updates for a long time. And it freezes far less often at exactly the wrong moment – right before a deadline, or in court.</p>
+<p>Then there is security. For a lawyer, that matters most.</p>
+<p>Apps run isolated from each other. The disk is encrypted by default. And Apple makes its money from hardware, not from <em>your</em> data. If you take professional confidentiality seriously, that is where you start.</p>
+<p>Just as important is how pleasant the system is to use. Apple pays enormous attention to detail and ease of use. Not as decoration. Steve Jobs put it more briefly: "design is how it works".</p>
+<p>Features that simply fall into place save you small frustrations every day – and small frustrations, every day, are not small frustrations.</p>
+<p>The devices work together seamlessly. Copy a paragraph on your iPhone and paste it on your Mac. The files on your Mac's desktop also open on your iPhone and your iPad. Etc.</p>
+<p>Now there is something new. Many of the most interesting AI applications come to the Mac first these days, run on Apple's own chips and stay local on your device. <em>Local</em> is the word that matters. In some of my own tools I use Apple's local AI, and for confidential information that is a blessing: nothing goes to a third party's server.</p>
+<p>The objection I hear most often from colleagues: many people use Windows, it is the standard. It is true that many people use Windows. But by now an enormous number of people use a Mac too. As an argument, "the standard" has not held up for years.</p>
+<p>No system is perfect. For legal practice, this comes closest.</p>`
   },
 
   {
