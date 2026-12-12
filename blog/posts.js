@@ -496,12 +496,16 @@ var POSTS = [
     slug: "apple-kaarten",
     topic: "achtergrond",
     platform: "beide",
-    intro: "Voor het opzoeken van een adres of de reistijd naar een zitting greep ik vroeger automatisch naar Google Maps.",
+    intro: "Een adres opzoeken, of de reistijd naar een zitting: ooit greep ik automatisch naar Google Maps. Nu niet meer. Mijn standaard is Apple Kaarten.",
     type: "blog",
     icon: "icons/maps.png",
-    title: "Waarom ik Apple Kaarten gebruik in plaats van Google Maps",
-    body: `<p>Voor het opzoeken van een adres of de reistijd naar een zitting greep ik vroeger automatisch naar Google Maps. Inmiddels gebruik ik standaard <a href="https://www.apple.com/maps/">Apple Kaarten</a>, en de belangrijkste reden is privacy. Apple koppelt je zoekopdrachten niet aan een persoonlijk profiel en bewaart je precieze locatie niet één-op-één. Voor wie beroepshalve met vertrouwelijke zaken bezig is, voelt dat juister.</p>
-<p>Inhoudelijk is het verschil klein geworden: kaartmateriaal, routes en reistijden zijn ruim voldoende voor dagelijks gebruik, en de integratie met de rest van de Mac en iPhone is naadloos. Niet voor niets bouwen mijn eigen apps Afstanden en RitLog op dezelfde Apple-kaarttechnologie. Google Maps blijft sterker in zeer uitgebreide bedrijfsinformatie en reviews — maar voor het werk van een advocaat weegt de privacy van Apple Kaarten wat mij betreft zwaarder.</p>`
+    title: "Waarom ik Apple Kaarten gebruik",
+    body: `<p>Een adres opzoeken, of de reistijd naar een zitting: ooit greep ik automatisch naar Google Maps. Nu niet meer. Mijn standaard is <a href="https://www.apple.com/maps/">Apple Kaarten</a>.</p>
+<p>De belangrijkste reden is privacy.</p>
+<p>Wie ergens een route naartoe zoekt, vertelt waar hij heen gaat. Bij een advocaat kan dat een cliënt zijn, een penitentiaire inrichting of een wederpartij. Apple koppelt die zoekopdrachten niet aan je account, maar aan willekeurige codes die steeds wisselen. De precieze locatie van waaruit je zocht, wordt <a href="https://www.apple.com/privacy/features/">binnen 24 uur vervangen door een minder precieze</a>. Apple heeft dus geen profiel van waar je bent geweest en wat je hebt gezocht. Voor wie beroepshalve met vertrouwelijke zaken werkt, hoort dat zo.</p>
+<p>Google Maps is nog steeds beter in uitgebreide bedrijfsinformatie en reviews. Zoek je een restaurant, dan telt dat. Zoek je een rechtbank, dan niet.</p>
+<p>En verder is het verschil klein geworden. Kaartmateriaal, routes en reistijden zijn ruim voldoende voor dagelijks gebruik, en op de Mac en de iPhone werkt alles naadloos samen. Mijn eigen apps Afstanden en RitLog draaien op dezelfde kaarttechnologie van Apple. Dat is geen toeval.</p>
+<p>De beste route naar een cliënt is er een die niemand anders hoeft te kennen.</p>`
   },
 
   {
