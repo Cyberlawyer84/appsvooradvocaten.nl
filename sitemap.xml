@@ -214,4 +214,356 @@
     <loc>https://appsvooradvocaten.nl/adresboek</loc>
     <lastmod>2026-11-16</lastmod>
   </url>
+  <!-- blog:begin -->
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/cryptomator-versleutelen/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/cryptomator-versleutelen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/cryptomator-encryption/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/cryptomator-versleutelen/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/timing-declarabele-uren/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/timing-declarabele-uren/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/timing-billable-hours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/timing-declarabele-uren/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/hazel-downloadmap/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/hazel-downloadmap/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/hazel-downloads-folder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/hazel-downloadmap/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/devonthink-dossierstukken/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/devonthink-dossierstukken/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/devonthink-case-documents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/devonthink-dossierstukken/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/tasktab-takenlijst/</loc>
+    <lastmod>2026-11-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/tasktab-takenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/tasktab-to-do-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/tasktab-takenlijst/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/alttab-wisselen-tussen-vensters/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/alttab-wisselen-tussen-vensters/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/alttab-switch-windows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/alttab-wisselen-tussen-vensters/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/waarom-een-mac/</loc>
+    <lastmod>2026-10-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/waarom-een-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/why-a-mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/waarom-een-mac/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/apple-kaarten/</loc>
+    <lastmod>2026-10-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/apple-kaarten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/apple-maps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/apple-kaarten/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/goodnotes-aantekeningen/</loc>
+    <lastmod>2026-10-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/goodnotes-aantekeningen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/goodnotes-handwritten-notes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/goodnotes-aantekeningen/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/tekstvervanging-macos/</loc>
+    <lastmod>2026-10-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/tekstvervanging-macos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/text-replacement-macos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/tekstvervanging-macos/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/swish-vensters-ordenen/</loc>
+    <lastmod>2026-09-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/swish-vensters-ordenen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/swish-arrange-windows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/swish-vensters-ordenen/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/onlyoffice/</loc>
+    <lastmod>2026-09-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/onlyoffice/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/onlyoffice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/onlyoffice/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/new-file-menu/</loc>
+    <lastmod>2026-09-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/new-file-menu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/new-file-menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/new-file-menu/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/iina-mediaspeler/</loc>
+    <lastmod>2026-09-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/iina-mediaspeler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/iina-media-player/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/iina-mediaspeler/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/folder-quick-look/</loc>
+    <lastmod>2026-08-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/folder-quick-look/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/folder-quick-look/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/folder-quick-look/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/folder-peek/</loc>
+    <lastmod>2026-08-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/folder-peek/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/folder-peek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/folder-peek/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/dockdoor-vensters/</loc>
+    <lastmod>2026-08-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/dockdoor-vensters/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/dockdoor-windows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/dockdoor-vensters/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/daisydisk-schijfruimte/</loc>
+    <lastmod>2026-08-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/daisydisk-schijfruimte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/daisydisk-disk-space/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/daisydisk-schijfruimte/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/cotypist-tekstsuggesties/</loc>
+    <lastmod>2026-08-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/cotypist-tekstsuggesties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/cotypist-text-suggestions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/cotypist-tekstsuggesties/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/macwhisper-audio-uitschrijven/</loc>
+    <lastmod>2026-07-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/macwhisper-audio-uitschrijven/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/macwhisper-transcribe-audio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/macwhisper-audio-uitschrijven/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/pdf-expert/</loc>
+    <lastmod>2026-07-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/pdf-expert/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/pdf-expert/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/pdf-expert/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/owlocr-tekst-uit-scans/</loc>
+    <lastmod>2026-07-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/owlocr-tekst-uit-scans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/owlocr-text-from-scans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/owlocr-tekst-uit-scans/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/atext-standaardteksten/</loc>
+    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/atext-standaardteksten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/atext-standard-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/atext-standaardteksten/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/ice-menubalk/</loc>
+    <lastmod>2026-06-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/ice-menubalk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/ice-menu-bar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/ice-menubalk/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/welkom/</loc>
+    <lastmod>2026-06-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/welkom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/welcome/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/welkom/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/cryptomator-encryption/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/cryptomator-versleutelen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/cryptomator-encryption/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/cryptomator-versleutelen/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/timing-billable-hours/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/timing-declarabele-uren/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/timing-billable-hours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/timing-declarabele-uren/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/hazel-downloads-folder/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/hazel-downloadmap/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/hazel-downloads-folder/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/hazel-downloadmap/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/devonthink-case-documents/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/devonthink-dossierstukken/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/devonthink-case-documents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/devonthink-dossierstukken/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/tasktab-to-do-list/</loc>
+    <lastmod>2026-11-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/tasktab-takenlijst/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/tasktab-to-do-list/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/tasktab-takenlijst/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/alttab-switch-windows/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/alttab-wisselen-tussen-vensters/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/alttab-switch-windows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/alttab-wisselen-tussen-vensters/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/why-a-mac/</loc>
+    <lastmod>2026-10-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/waarom-een-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/why-a-mac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/waarom-een-mac/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/apple-maps/</loc>
+    <lastmod>2026-10-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/apple-kaarten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/apple-maps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/apple-kaarten/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/goodnotes-handwritten-notes/</loc>
+    <lastmod>2026-10-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/goodnotes-aantekeningen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/goodnotes-handwritten-notes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/goodnotes-aantekeningen/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/text-replacement-macos/</loc>
+    <lastmod>2026-10-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/tekstvervanging-macos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/text-replacement-macos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/tekstvervanging-macos/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/swish-arrange-windows/</loc>
+    <lastmod>2026-09-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/swish-vensters-ordenen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/swish-arrange-windows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/swish-vensters-ordenen/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/onlyoffice/</loc>
+    <lastmod>2026-09-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/onlyoffice/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/onlyoffice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/onlyoffice/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/new-file-menu/</loc>
+    <lastmod>2026-09-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/new-file-menu/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/new-file-menu/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/new-file-menu/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/iina-media-player/</loc>
+    <lastmod>2026-09-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/iina-mediaspeler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/iina-media-player/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/iina-mediaspeler/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/folder-quick-look/</loc>
+    <lastmod>2026-08-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/folder-quick-look/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/folder-quick-look/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/folder-quick-look/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/folder-peek/</loc>
+    <lastmod>2026-08-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/folder-peek/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/folder-peek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/folder-peek/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/dockdoor-windows/</loc>
+    <lastmod>2026-08-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/dockdoor-vensters/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/dockdoor-windows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/dockdoor-vensters/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/daisydisk-disk-space/</loc>
+    <lastmod>2026-08-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/daisydisk-schijfruimte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/daisydisk-disk-space/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/daisydisk-schijfruimte/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/cotypist-text-suggestions/</loc>
+    <lastmod>2026-08-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/cotypist-tekstsuggesties/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/cotypist-text-suggestions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/cotypist-tekstsuggesties/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/macwhisper-transcribe-audio/</loc>
+    <lastmod>2026-07-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/macwhisper-audio-uitschrijven/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/macwhisper-transcribe-audio/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/macwhisper-audio-uitschrijven/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/pdf-expert/</loc>
+    <lastmod>2026-07-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/pdf-expert/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/pdf-expert/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/pdf-expert/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/owlocr-text-from-scans/</loc>
+    <lastmod>2026-07-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/owlocr-tekst-uit-scans/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/owlocr-text-from-scans/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/owlocr-tekst-uit-scans/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/atext-standard-text/</loc>
+    <lastmod>2026-06-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/atext-standaardteksten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/atext-standard-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/atext-standaardteksten/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/ice-menu-bar/</loc>
+    <lastmod>2026-06-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/ice-menubalk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/ice-menu-bar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/ice-menubalk/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/welcome/</loc>
+    <lastmod>2026-06-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/welkom/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/welcome/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/welkom/"/>
+  </url>
+  <!-- blog:eind -->
 </urlset>

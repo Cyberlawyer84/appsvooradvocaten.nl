@@ -4,12 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Blog &amp; tips — Apps voor Advocaten</title>
-  <meta name="description" content="Nieuws over mijn apps en tips over andere apps die nuttig kunnen zijn voor de juridische praktijk.">
+  <meta name="description" content="Praktische tips voor advocaten die met een Mac of iPhone werken. Kort, zonder jargon en meteen te gebruiken.">
   <meta name="theme-color" content="#f5efe4">
   <link rel="canonical" href="https://appsvooradvocaten.nl/blog">
   <link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog">
   <link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog">
   <link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blog &amp; tips — Apps voor Advocaten">
+  <meta property="og:description" content="Praktische tips voor advocaten die met een Mac of iPhone werken. Kort, zonder jargon en meteen te gebruiken.">
+  <meta property="og:url" content="https://appsvooradvocaten.nl/blog/">
+  <meta property="og:image" content="https://appsvooradvocaten.nl/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png?v=2" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
@@ -17,6 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css?v=7">
+  <link rel="stylesheet" href="/blog/blog.css?v=3">
 </head>
 <body>
 
@@ -37,12 +44,17 @@
   </div>
 </div></nav>
 
-<section class="lp"><div class="con">
-  <div class="lc" style="text-align:center;margin-bottom:2.5rem">
-    <h1>Blog &amp; tips</h1>
-    <p class="lu">Nieuws over mijn apps en tips over andere apps die nuttig kunnen zijn voor de juridische praktijk.</p>
+<section class="bl" id="bl"><div class="con">
+  <div class="bl-top">
+    <div><h1>Blog &amp; tips</h1><p>Praktische tips voor advocaten die met een Mac of iPhone werken. Kort, zonder jargon en meteen te gebruiken.</p></div>
+    <div class="bl-zoek"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="bl-q" type="search" aria-label="Zoek in de berichten" placeholder="Zoek, bijv. pdf" autocomplete="off"></div>
   </div>
-  <div class="posts" id="posts"></div>
+  <div class="bl-ond" id="bl-ond"></div>
+  <div class="bl-rij">
+    <div class="bl-seg"><button type="button" data-p="" aria-pressed="true">Alle apparaten</button><button type="button" data-p="Mac" aria-pressed="false">Mac</button><button type="button" data-p="iPhone" aria-pressed="false">iPhone</button></div>
+    <output id="bl-tel"></output>
+  </div>
+  <div id="bl-res"><noscript><p class="bl-leeg">JavaScript staat uit. Zet het aan om de berichten te zien.</p></noscript></div>
 </div></section>
 
 <footer><div class="fti">
@@ -57,44 +69,9 @@
   </div>
 </div></footer>
 
-<script src="posts.js?v=12"></script>
-<script>
-function fmtDate(iso){
-  var m=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december'];
-  var p=String(iso).split('-');
-  return parseInt(p[2],10)+' '+m[parseInt(p[1],10)-1]+' '+p[0];
-}
-function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
-(function(){
-  var el=document.getElementById('posts');
-  if(!window.POSTS||!POSTS.length){ el.innerHTML='<p class="blog-empty">Nog geen berichten.</p>'; return; }
-  // Alleen berichten tonen waarvan de publicatiedatum is bereikt (datum in de toekomst = nog verborgen).
-  var d=new Date(), pad=function(n){ return (n<10?'0':'')+n; };
-  var today=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
-  var visible=POSTS.filter(function(p){ return p.date<=today; });
-  if(!visible.length){ el.innerHTML='<p class="blog-empty">Nog geen berichten.</p>'; return; }
-  var sorted=visible.sort(function(a,b){ return a.date<b.date?1:(a.date>b.date?-1:0); });
-  el.innerHTML=sorted.map(function(p){
-    var isTip=p.type==='tip';
-    var badge='<span class="pbadge '+(isTip?'tip':'blog')+'">'+(isTip?'Tip':'Blog')+'</span>';
-    var appline='';
-    if(isTip){
-      var app=p.app?'<span class="appname">'+esc(p.app)+'</span>':'';
-      var link=p.link?'<a class="applink" href="'+esc(p.link)+'">Bekijk app →</a>':'';
-      if(app||link){ appline='<div class="appline">'+app+link+'</div>'; }
-    }
-    var icon=p.icon?'<img class="post-icon" src="'+esc(p.icon)+'" alt="'+esc((p.app||p.title)+' icoon')+'" loading="lazy">':'';
-    var disc=(isTip && !p.nodisc)?'<p class="post-disc">Transparantie: dit is geen betaalde samenwerking of affiliate. Ik heb geen financiële betrokkenheid bij de hier besproken app en ontvang er niets voor.</p>':'';
-    var foot='<div class="post-foot"><div class="post-sign">'+fmtDate(p.date)+' · Jeroen Gunning</div>'+disc+'</div>';
-    return '<article class="post">'+
-      '<div class="post-top">'+badge+'</div>'+
-      '<div class="post-head'+(icon?'':' no-icon')+'">'+icon+'<h2>'+esc(p.title)+'</h2></div>'+appline+
-      '<div class="post-body">'+(p.body||'')+'</div>'+
-      foot+
-    '</article>';
-  }).join('');
-})();
-</script>
+<script src="posts.js?v=16"></script>
+<script src="/blog/blog.js?v=3"></script>
+<script>BLOG.overzicht();</script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ef8eed3faf3d45708bfdc234f0f8e7bd"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

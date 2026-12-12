@@ -12,6 +12,14 @@
      app:    "Naam van de app"
      link:   "https://..."           (naar de app of website)
 
+   Voor de nieuwe blogpagina horen er ook bij:
+     slug:     "korte-naam"          (het adres: /blog/korte-naam/)
+     topic:    documenten, bestanden, bediening, typen, privacy, uren of achtergrond
+     platform: "Mac", "iPhone" of "beide"
+     builtin:  true                  (alleen als het al op het apparaat zit)
+     intro:    "Eén of twee zinnen"  (op de kaart en bij delen)
+   Voer na elke wijziging uit:  node blog/maak-paginas.js
+
    Om een bericht toe te voegen: kopieer een heel blok (inclusief de komma),
    plak het erbij en pas de velden aan. De nieuwste verschijnt vanzelf bovenaan.
 
@@ -23,7 +31,301 @@
 var POSTS = [
 
   {
+    date: "2027-04-12",
+    slug: "focus",
+    topic: "bediening",
+    platform: "iPhone",
+    builtin: true,
+    intro: "Een telefoon die trilt tijdens een zitting is pijnlijk. Alles uitzetten is ook niet ideaal, want dan mis je dat ene telefoontje dat wel belangrijk is.",
+    type: "tip",
+    app: "Focus",
+    nodisc: true,
+    icon: "icons/settings.png",
+    title: "Een focus voor zitting, en een voor kantoor",
+    body: `<p>Een telefoon die trilt tijdens een zitting is pijnlijk. Alles uitzetten is ook niet ideaal, want dan mis je dat ene telefoontje dat wel belangrijk is. Met een focus bepaal je per situatie wie en wat je mag storen.</p>
+<p><strong>Zo maak je een focus "Zitting"</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Ga naar "Instellingen" > "Focus" en tik op de plusknop.</li><li>Kies een aangepaste focus en noem hem "Zitting".</li><li>Kies welke mensen je wel mogen bereiken, bijvoorbeeld alleen je secretariaat.</li><li>Laat bij apps alles weg, of kies alleen wat je echt nodig hebt.</li></ol>
+<img src="/blog/img/focus-nl.png" alt="Voorbeeld van een focus voor zitting en een focus voor kantoor" width="1360" height="566" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>Je zet de focus aan via het bedieningspaneel. Met "Voeg schema toe" kan het ook vanzelf: op een vast tijdstip of op een bepaalde plek, zoals de rechtbank waar je vaak komt.</p>
+<p><strong>Voor kantoor</strong> werkt een tweede focus goed. Laat daarin alleen werkapps door, en koppel er met een focusfilter je werkagenda aan. 's Avonds doe je het omgekeerde.</p>
+<p><strong>Twijfel je of hij goed staat?</strong> Laat iemand je bellen terwijl de focus aan is. En zet je telefoon op zitting voor de zekerheid ook gewoon op stil.</p>`
+  },
+
+  {
+    date: "2027-04-05",
+    slug: "tekst-uit-foto",
+    topic: "typen",
+    platform: "iPhone",
+    builtin: true,
+    intro: "Een parketnummer overtypen van een brief is vervelend en je maakt zo een fout.",
+    type: "tip",
+    app: "Livetekst",
+    nodisc: true,
+    icon: "icons/photos.png",
+    title: "Tekst overnemen uit een foto met je iPhone",
+    body: `<p>Een parketnummer overtypen van een brief is vervelend en je maakt zo een fout. Je iPhone kan de tekst in een foto lezen, zodat je hem gewoon kunt kopiëren. Apple noemt dat Livetekst.</p>
+<p><strong>Zo werkt het</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Maak een foto van de brief of open een bestaande foto.</li><li>Houd je vinger op een woord in de foto.</li><li>Versleep de blauwe puntjes tot je alles hebt wat je nodig hebt.</li><li>Tik op "Kopieer" en plak de tekst in een e-mail of notitie.</li></ol>
+<img src="/blog/img/livetekst-nl.png" alt="Een voorbeeldbrief waarin het parketnummer is geselecteerd om te kopiëren" width="1360" height="656" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>Staat er een telefoonnummer of e-mailadres in de foto? Tik erop en je belt of mailt direct. Je kunt tekst ook meteen laten vertalen, handig bij een stuk in een andere taal. Voor officieel gebruik blijft een beëdigde vertaling natuurlijk nodig.</p>
+<p><strong>Werkt het niet?</strong> Kijk bij "Instellingen" > "Algemeen" > "Taal en regio" of "Livetekst" aan staat.</p>
+<p><strong>Controleer nummers altijd.</strong> Een 1 en een 7 of een 0 en een O worden soms verwisseld, zeker bij een onscherpe foto.</p>`
+  },
+
+  {
+    date: "2027-03-29",
+    slug: "schermafbeeldingen",
+    topic: "typen",
+    platform: "Mac",
+    builtin: true,
+    intro: "Een bericht op een website vastleggen, een foutmelding doorsturen, een stukje uit een document laten zien: met deze toetsen heb je het in een seconde.",
+    type: "tip",
+    app: "Schermafbeelding",
+    nodisc: true,
+    icon: "icons/screenshot.png",
+    title: "Schermafbeeldingen maken: vier toetsen die je moet kennen",
+    body: `<p>Een bericht op een website vastleggen, een foutmelding doorsturen, een stukje uit een document laten zien: met deze toetsen heb je het in een seconde.</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Shift + Command + 3:</strong> je hele scherm.</li><li><strong>Shift + Command + 4:</strong> een stuk van je scherm. Sleep een kader om wat je nodig hebt.</li><li><strong>Shift + Command + 4, daarna de spatiebalk:</strong> één venster, netjes uitgesneden. Klik op het venster.</li><li><strong>Shift + Command + 5:</strong> een balk met alle opties, ook om je scherm te filmen.</li></ul>
+<img src="/blog/img/schermafbeelding-nl.png" alt="Overzicht van de vier toetscombinaties voor schermafbeeldingen" width="1360" height="744" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>De handigste truc:</strong> houd ook Control ingedrukt. De afbeelding komt dan niet op je bureaublad, maar op je klembord. Je plakt hem meteen in een e-mail of document, en je bureaublad blijft leeg.</p>
+<p>Wil je de afbeeldingen liever in een vaste map? Druk op Shift + Command + 5 en kies onder "Opties" een andere plek.</p>
+<p><strong>Gebruik je een schermafbeelding als bewijs?</strong> Zorg dan dat het webadres en de datum zichtbaar zijn, en bewaar het originele bestand. Wil je pijlen zetten of namen onleesbaar maken, kijk dan eens naar Shottr, dat ik eerder besprak.</p>`
+  },
+
+  {
+    date: "2027-03-22",
+    slug: "klembordgeschiedenis",
+    topic: "typen",
+    platform: "Mac",
+    builtin: true,
+    intro: "Je kopieert een zaaknummer, daarna een adres, en het zaaknummer is weg.",
+    type: "tip",
+    app: "Spotlight",
+    nodisc: true,
+    icon: "icons/spotlight.png",
+    title: "Klembordgeschiedenis zit nu gewoon in je Mac",
+    body: `<p>Je kopieert een zaaknummer, daarna een adres, en het zaaknummer is weg. Sinds macOS Tahoe (versie 26) onthoudt je Mac zelf wat je eerder hebt gekopieerd. Je vindt het in Spotlight, de zoekbalk van je Mac.</p>
+<p><strong>Zo werkt het</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Druk op Command + spatiebalk om Spotlight te openen.</li><li>Druk op Command + 4. De eerste keer kan je Mac vragen of je dit wilt toestaan.</li><li>Je ziet een lijst van wat je hebt gekopieerd. Typ een woord om te zoeken.</li><li>Kies wat je nodig hebt en gebruik het opnieuw.</li></ol>
+<img src="/blog/img/klembord-nl.png" alt="De toetsen voor Spotlight en het klembord, met een lijst van eerder gekopieerde tekst" width="1360" height="543" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Denk aan vertrouwelijkheid.</strong> Alles wat je kopieert kan in die lijst komen, ook gegevens van cliënten. In "Systeeminstellingen" > "Spotlight" kun je instellen hoelang de geschiedenis bewaard blijft, haar wissen of helemaal uitzetten. Ik zou voor een korte bewaartijd kiezen.</p>
+<p>Eerder schreef ik over Maccy, dat hetzelfde doet. Wil je fragmenten vastzetten of bepaalde apps uitsluiten, dan blijft Maccy de betere keuze. Voor gewoon gebruik is de ingebouwde versie genoeg.</p>`
+  },
+
+  {
+    date: "2027-03-15",
+    slug: "slimme-mappen",
+    topic: "bestanden",
+    platform: "Mac",
+    builtin: true,
+    intro: "Een slimme map is eigenlijk een bewaarde zoekopdracht. Je verplaatst niets: de map laat vanzelf alle bestanden zien die aan jouw voorwaarden voldoen, waar ze ook staan.",
+    type: "tip",
+    app: "Finder",
+    nodisc: true,
+    icon: "icons/finder.png",
+    title: "Slimme mappen: altijd de juiste stukken bij elkaar",
+    body: `<p>Een slimme map is eigenlijk een bewaarde zoekopdracht. Je verplaatst niets: de map laat vanzelf alle bestanden zien die aan jouw voorwaarden voldoen, waar ze ook staan.</p>
+<p><strong>Voorbeeld: alle pdf's van de laatste zeven dagen</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open de Finder en kies "Archief" > "Nieuwe slimme map".</li><li>Klik op de plusknop rechtsboven.</li><li>Kies als eerste voorwaarde dat de soort pdf is.</li><li>Klik nog eens op de plus en kies dat het bestand in de laatste zeven dagen is gewijzigd.</li><li>Klik op "Bewaar" en laat "Voeg toe aan navigatiekolom" aan staan.</li></ol>
+<img src="/blog/img/slimmemap-nl.png" alt="Voorwaarden links, gevonden pdf-bestanden uit verschillende mappen rechts" width="1360" height="543" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>De map staat nu links in elk Finder-venster en werkt zichzelf bij.</p>
+<p><strong>Andere ideeën voor kantoor:</strong></p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>alle stukken met een bepaald dossiernummer in de naam;</li><li>grote bestanden die je al een jaar niet hebt geopend;</li><li>alle Word-bestanden waaraan je deze week hebt gewerkt.</li></ul>
+<p><strong>Let op:</strong> verwijder je een bestand in een slimme map, dan verwijder je het echte bestand. Verwijder je de slimme map zelf, dan blijven je bestanden gewoon staan.</p>`
+  },
+
+  {
+    date: "2027-03-08",
+    slug: "pdf-samenvoegen",
+    topic: "documenten",
+    platform: "Mac",
+    builtin: true,
+    intro: "Een processtuk met producties als één bestand indienen? Plaats je stukken niet op een willekeurige website die pdf's samenvoegt: dan geef je dossierstukken uit handen.",
+    type: "tip",
+    app: "Voorvertoning",
+    nodisc: true,
+    icon: "icons/preview.png",
+    title: "Pdf's samenvoegen zonder extra programma",
+    body: `<p>Een processtuk met producties als één bestand indienen? Plaats je stukken niet op een willekeurige website die pdf's samenvoegt: dan geef je dossierstukken uit handen. Je Mac kan het zelf.</p>
+<p><strong>Zo werkt het</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open de eerste pdf in Voorvertoning en kies "Archief" > "Dupliceer". Zo blijft je origineel zoals het is.</li><li>Kies "Weergave" > "Miniaturen". Links zie je nu alle pagina's.</li><li>Sleep de volgende pdf vanuit de Finder naar de plek in die kolom waar hij moet komen.</li><li>Sleep pagina's naar boven of beneden om de volgorde te veranderen.</li><li>Een pagina te veel? Selecteer hem en druk op de Delete-toets.</li><li>Bewaar het bestand onder een nieuwe naam.</li></ol>
+<img src="/blog/img/samenvoegen-nl.png" alt="Een pdf wordt tussen pagina 1 en 2 in de kolom met miniaturen gesleept" width="1360" height="820" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Let op de plek waar je loslaat.</strong> Controleer daarna in de kolom of alle pagina's erin zitten en goed staan. Moet je vaak grote bundels maken met bladwijzers of paginanummers, dan is een programma als PDF Expert handiger.</p>`
+  },
+
+  {
+    date: "2027-03-01",
+    slug: "bestanden-hernoemen",
+    topic: "bestanden",
+    platform: "Mac",
+    builtin: true,
+    intro: "Je hebt een map vol bestanden met namen als \"scan0043.pdf\" en ze moeten \"Productie 1\", \"Productie 2\" enzovoort heten.",
+    type: "tip",
+    app: "Finder",
+    nodisc: true,
+    icon: "icons/finder.png",
+    title: "Twintig producties hernoemen in tien seconden",
+    body: `<p>Je hebt een map vol bestanden met namen als "scan0043.pdf" en ze moeten "Productie 1", "Productie 2" enzovoort heten. Dat hoef je niet één voor één te doen. De Finder doet het in één keer.</p>
+<p><strong>Zo werkt het</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Zet de bestanden in de juiste volgorde en selecteer ze allemaal.</li><li>Klik er met de rechtermuisknop op en kies "Wijzig naam".</li><li>Kies in het menu linksboven voor "Structuur".</li><li>Kies bij "Naamnotatie" voor "Naam en index".</li><li>Typ bij "Aangepaste notatie" het woord "Productie" met een spatie erachter en kies bij welk nummer je begint.</li><li>Kijk naar het voorbeeld onderin en klik op "Wijzig naam".</li></ol>
+<img src="/blog/img/hernoemen-nl.png" alt="Links de oude bestandsnamen, rechts Productie 1 tot en met 4" width="1360" height="635" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>In hetzelfde venster kun je ook tekst vervangen of toevoegen. Zo zet je in één keer een dossiernummer vóór alle bestandsnamen.</p>
+<p><strong>Ging het mis?</strong> Druk op Command + Z en alle oude namen staan terug. Controleer vooral of de volgorde klopt, want daar gaat het meestal fout.</p>`
+  },
+
+  {
+    date: "2027-02-22",
+    slug: "opdrachten",
+    topic: "bediening",
+    platform: "beide",
+    builtin: true,
+    intro: "Op je Mac en iPhone staat een app die veel mensen nooit openen: Opdrachten.",
+    type: "tip",
+    app: "Opdrachten",
+    nodisc: true,
+    icon: "icons/shortcuts.png",
+    title: "Opdrachten: laat je Mac en iPhone het saaie werk doen",
+    body: `<p>Op je Mac en iPhone staat een app die veel mensen nooit openen: Opdrachten. Daarmee zet je handelingen die je steeds herhaalt achter één knop. Je hoeft niet te kunnen programmeren. Je stapelt blokjes op elkaar, en elk blokje doet één ding.</p>
+<p><strong>Wat je er in de praktijk mee kunt</strong></p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Onderweg naar zitting:</strong> één tik stuurt je kantoor een bericht, zet een focus aan en opent de route.</li><li><strong>Foto's naar pdf:</strong> selecteer een paar foto's van stukken en maak er één pdf van.</li><li><strong>Pdf verkleinen:</strong> een bijlage die te groot is voor de mail krijgt een kleinere bestandsgrootte.</li><li><strong>Tekst uit een afbeelding:</strong> maak een foto van een brief en zet de tekst meteen op je klembord.</li></ul>
+<img src="/blog/img/opdrachten-nl.png" alt="De voorbeeldopdracht: ontvang foto's, maak er een pdf van en bewaar die" width="702" height="594" loading="lazy" style="display:block;width:100%;max-width:360px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Je eerste opdracht in vijf minuten</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open Opdrachten op je iPhone en tik op de plusknop. Zie je een vak om je opdracht te beschrijven, tik dan op "Wijzig".</li><li>Zoek "Maak pdf aan" en voeg die taak toe. Voeg daaronder "Bewaar bestand" toe.</li><li>Tik onderin op de i-knop en zet "Toon in deelpaneel" aan.</li><li>Tik bij "Maak pdf van" op "Invoer" en kies "Invoer opdracht".</li><li>Tik bovenaan op de naam en noem de opdracht bijvoorbeeld "Maak pdf".</li><li>Selecteer in Foto's een paar foto's, tik op de deelknop en kies je opdracht.</li></ol>
+<p>Op de Mac kun je een opdracht ook vastzetten in de menubalk of gebruiken als snelle taak in de Finder. Heb je geen zin om zelf te bouwen, kijk dan in de Galerie: daar staan kant-en-klare voorbeelden.</p>
+<p><strong>Automatiseringen</strong> gaan nog verder. Dan start een opdracht vanzelf, bijvoorbeeld op een vast tijdstip of als je op kantoor aankomt.</p>
+<p><strong>Twee tips.</strong> Begin klein, met één handeling die je elke dag doet. En kijk bij opdrachten van anderen eerst welke blokjes erin zitten, want een opdracht kan ook gegevens versturen.</p>`
+  },
+
+  {
+    date: "2027-02-15",
+    slug: "apps-vergrendelen-iphone",
+    topic: "privacy",
+    platform: "iPhone",
+    builtin: true,
+    intro: "Je laat iemand een foto zien of geeft je telefoon even uit handen. Eén veeg verder staan je berichten en e-mail.",
+    type: "tip",
+    app: "iPhone",
+    nodisc: true,
+    icon: "icons/settings.png",
+    title: "Vergrendel of verberg apps op je iPhone",
+    body: `<p>Je laat iemand een foto zien of geeft je telefoon even uit handen. Eén veeg verder staan je berichten en e-mail. Je kunt apps daarom apart op slot zetten, zodat ze alleen met jouw gezicht, vingerafdruk of code opengaan.</p>
+<p><strong>Zo vergrendel je een app</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Houd je vinger op het symbool van de app op je beginscherm.</li><li>Tik op "Vereis Face ID". Op sommige toestellen staat er "Vereis Touch ID" of "Vereis toegangscode".</li><li>Bevestig je keuze.</li></ol>
+<img src="/blog/img/vergrendelen-nl.png" alt="De twee keuzes: een app vergrendelen of ook verbergen" width="1360" height="533" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>De inhoud van een vergrendelde app verschijnt ook niet meer in meldingen en zoekresultaten. Dat is precies wat je wilt als je telefoon op tafel ligt tijdens een bespreking.</p>
+<p><strong>Verbergen gaat nog een stap verder.</strong> Kies je "Verberg en vereis Face ID", dan verdwijnt de app van je beginscherm en komt hij in de map "Verborgen" in de appbibliotheek. Let op: een verborgen app stuurt geen meldingen meer. Standaardapps van Apple kun je niet verbergen.</p>
+<p>Mijn advies: vergrendel in elk geval de apps waarmee je met cliënten communiceert.</p>`
+  },
+
+  {
+    date: "2027-02-08",
+    slug: "documenten-scannen-iphone",
+    topic: "documenten",
+    platform: "iPhone",
+    builtin: true,
+    intro: "Een stuk dat je op zitting krijgt, een getekende volmacht, een bonnetje: je iPhone maakt er een nette pdf van.",
+    type: "tip",
+    app: "Notities en Bestanden",
+    nodisc: true,
+    icon: "icons/notes.png",
+    title: "Documenten scannen met je iPhone, zonder extra app",
+    body: `<p>Een stuk dat je op zitting krijgt, een getekende volmacht, een bonnetje: je iPhone maakt er een nette pdf van. Een aparte scan-app is niet nodig.</p>
+<p><strong>Direct als pdf in een map</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open de app Bestanden.</li><li>Tik op de knop met de drie puntjes en kies "Scan documenten".</li><li>Houd je iPhone boven het papier. De foto wordt vanzelf genomen en rechtgetrokken.</li><li>Scan de volgende pagina's en bewaar het geheel als één bestand in de map die je wilt.</li></ol>
+<img src="/blog/img/scannen-nl.png" alt="Het menu in de app Bestanden met de optie Scan documenten" width="702" height="521" loading="lazy" style="display:block;width:100%;max-width:360px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Of in een notitie</strong>: open een notitie, tik op de paperclip en kies "Scan documenten". Handig als je er meteen aantekeningen bij wilt maken. Je kunt een scan in Notities ook ondertekenen.</p>
+<p><strong>Voor een goede scan:</strong> leg het papier op een donkere ondergrond, zorg voor licht van opzij en kies zwart-wit als het alleen om tekst gaat. Geef het bestand daarna meteen een duidelijke naam, want "Gescand document 14" vind je nooit meer terug.</p>`
+  },
+
+  {
+    date: "2027-02-01",
+    slug: "foto-delen-zonder-locatie",
+    topic: "privacy",
+    platform: "iPhone",
+    builtin: true,
+    intro: "Je iPhone slaat bij de meeste foto's op waar je ze hebt gemaakt. Stuur je zo'n foto door, dan kan de ontvanger die plek zien.",
+    type: "tip",
+    app: "Foto's",
+    nodisc: true,
+    icon: "icons/photos.png",
+    title: "Deel een foto zonder je locatie mee te sturen",
+    body: `<p>Je iPhone slaat bij de meeste foto's op waar je ze hebt gemaakt. Stuur je zo'n foto door, dan kan de ontvanger die plek zien. Bij een foto die je bij een cliënt thuis hebt genomen, wil je dat niet.</p>
+<p><strong>Per foto, vlak voor het delen</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open Foto's en selecteer de foto of foto's.</li><li>Tik op de deelknop.</li><li>Tik bovenaan op "Opties".</li><li>Zet "Locatie" uit en deel de foto zoals je gewend bent.</li></ol>
+<img src="/blog/img/fotolocatie-nl.png" alt="Het scherm Opties in de app Foto's, met Locatie uitgeschakeld" width="702" height="693" loading="lazy" style="display:block;width:100%;max-width:360px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>De foto op je eigen telefoon verandert niet. Alleen de kopie die je verstuurt, bevat geen locatie meer.</p>
+<p><strong>Liever nooit een locatie opslaan?</strong> Ga naar "Instellingen" > "Privacy en beveiliging" > "Locatievoorzieningen" > "Camera" en kies "Nooit". Dat geldt alleen voor nieuwe foto's. Bedenk wel dat een locatie soms juist nuttig is, bijvoorbeeld als je later moet kunnen laten zien waar een foto is gemaakt.</p>`
+  },
+
+  {
+    date: "2027-01-25",
+    slug: "pdf-met-wachtwoord",
+    topic: "privacy",
+    platform: "Mac",
+    builtin: true,
+    intro: "Soms wil je een stuk mailen dat niet iedereen mag kunnen openen. Je hebt daar geen extra programma voor nodig: Voorvertoning kan een wachtwoord op een pdf zetten.",
+    type: "tip",
+    app: "Voorvertoning",
+    nodisc: true,
+    icon: "icons/preview.png",
+    title: "Een pdf beveiligen met een wachtwoord",
+    body: `<p>Soms wil je een stuk mailen dat niet iedereen mag kunnen openen. Je hebt daar geen extra programma voor nodig: Voorvertoning kan een wachtwoord op een pdf zetten.</p>
+<p><strong>Zo werkt het</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open de pdf in Voorvertoning en kies "Archief" > "Exporteer als…".</li><li>Geef het bestand een andere naam, zodat je origineel onbeveiligd blijft.</li><li>Klik op "Bevoegdheden…".</li><li>Zet aan dat er een wachtwoord nodig is om het document te openen, en vul dat twee keer in.</li><li>Vul ook een eigenaarswachtwoord in. Daarmee bepaal je wie mag afdrukken, kopiëren of wijzigen.</li><li>Bevestig en klik op "Bewaar".</li></ol>
+<img src="/blog/img/wachtwoord-nl.png" alt="Stuur het bestand per e-mail en het wachtwoord per telefoon of sms" width="1360" height="609" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Stuur het wachtwoord nooit in dezelfde e-mail.</strong> Geef het telefonisch door of stuur een sms. Bewaar het zelf ook, bijvoorbeeld in de app Wachtwoorden.</p>
+<p>Een wachtwoord is een handig extra slot, geen vervanging voor beveiligd mailen. Gebruik je daar op kantoor een dienst voor, blijf dat dan vooral doen bij gevoelige stukken.</p>`
+  },
+
+  {
+    date: "2027-01-18",
+    slug: "pdf-zwartlakken",
+    topic: "privacy",
+    platform: "Mac",
+    builtin: true,
+    intro: "Een zwart vlak over een naam tekenen lijkt veilig, maar dat is het vaak niet.",
+    type: "tip",
+    app: "Voorvertoning",
+    nodisc: true,
+    icon: "icons/preview.png",
+    title: "Een pdf écht zwartlakken op je Mac",
+    body: `<p>Een zwart vlak over een naam tekenen lijkt veilig, maar dat is het vaak niet. De tekst zit er dan nog onder en is met kopiëren en plakken zo weer zichtbaar. Voorvertoning, het programma waarmee je Mac pdf's opent, heeft een functie die de tekst echt verwijdert: "Redigeer".</p>
+<p><strong>Zo werkt het</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open de pdf in Voorvertoning en kies eerst "Archief" > "Dupliceer". Voorvertoning bewaart wijzigingen automatisch, dus werk altijd in een kopie.</li><li>Kies "Extra's" > "Redigeer".</li><li>Sleep over de tekst die weg moet. Die wordt zwart.</li><li>Bewaar het document en sluit het. Pas bij het sluiten is de tekst definitief verwijderd.</li></ol>
+<img src="/blog/img/zwartlakken-nl.png" alt="Links is de naam onder het zwarte vlak nog te kopiëren, rechts is hij echt verwijderd" width="1360" height="590" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Controleer het altijd.</strong> Open de kopie opnieuw, zoek met Command + F op de naam die je hebt weggelakt en probeer de tekst onder een zwart vlak te kopiëren. Vind je niets, dan is het goed gegaan. Kijk bij een gescand stuk extra goed, en vergeet de bestandsnaam niet: daar staat ook vaak een naam in.</p>`
+  },
+
+  {
+    date: "2027-01-11",
+    slug: "zip-bestanden-opruimen",
+    topic: "bestanden",
+    platform: "Mac",
+    builtin: true,
+    intro: "Je krijgt een dossier als zip-bestand, dubbelklikt erop en de map met stukken verschijnt.",
+    type: "tip",
+    app: "Archiveringshulpprogramma",
+    nodisc: true,
+    icon: "icons/archiveringshulp.png",
+    title: "Nooit meer dubbele zip-bestanden in je downloadmap",
+    body: `<p>Je krijgt een dossier als zip-bestand, dubbelklikt erop en de map met stukken verschijnt. Alleen: het zip-bestand zelf blijft er gewoon naast staan. Na een paar maanden staat je downloadmap vol met bestanden die je allang hebt uitgepakt. Je Mac kan dat voortaan zelf opruimen. De instelling bestaat al jaren, maar zit in een programma dat bijna niemand ooit opent.</p>
+<p><strong>Zo stel je het in</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75">
+<li>Druk op Command + spatiebalk, typ "Archiveringshulpprogramma" en druk op Enter. Er verschijnt geen venster, alleen een menubalk bovenin.</li>
+<li>Druk op Command + komma om de instellingen te openen.</li>
+<li>Kies bij "Na uitpakken" voor "verplaats archief naar prullenmand".</li>
+</ol>
+<p>Klaar. Dubbelklik je voortaan op een zip-bestand, dan houd je alleen de uitgepakte map over.</p>
+<p>In hetzelfde menu staat ook "verwijder archief". Dan is het zip-bestand meteen weg. Ik raad de prullenmand aan: heb je het origineel toch nog nodig, dan haal je het zo terug. Wil je dat de prullenmand zichzelf leegt, zet dan in de Finder-instellingen onder "Geavanceerd" aan dat onderdelen na 30 dagen worden verwijderd.</p>
+<p>Wil je verder gaan en ook andere downloads automatisch laten sorteren? Kijk dan eens naar Hazel, dat ik eerder besprak. Het idee voor deze tip komt van <a href="https://9to5mac.com/2026/12/11/this-one-macos-setting-has-made-my-downloads-folder-much-less-cluttered/">9to5Mac</a>.</p>`
+  },
+
+  {
     date: "2027-01-04",
+    slug: "soulver-rekenen",
+    topic: "uren",
+    platform: "Mac",
+    intro: "Soms wil je even snel iets uitrekenen zonder een spreadsheet op te tuigen: een optelsom van posten, een rentebedrag, een verdeling van kosten.",
     type: "tip",
     app: "Soulver",
     icon: "icons/soulver.png",
@@ -35,6 +337,10 @@ var POSTS = [
 
   {
     date: "2026-12-28",
+    slug: "maccy-klembordgeschiedenis",
+    topic: "typen",
+    platform: "Mac",
+    intro: "Hoe vaak kopieer je iets, plak je er iets anders overheen, en ben je dat eerste kwijt?",
     type: "tip",
     app: "Maccy",
     icon: "icons/maccy.png",
@@ -46,6 +352,10 @@ var POSTS = [
 
   {
     date: "2026-12-21",
+    slug: "shottr-schermafbeeldingen",
+    topic: "typen",
+    platform: "Mac",
+    intro: "Een schermafbeelding maken doe je op de Mac zo, maar er iets mee dóén — een pijl zetten, een passage markeren, gevoelige gegevens wegvegen — is met de ingebouwde tools omslachtig.",
     type: "tip",
     app: "Shottr",
     icon: "icons/shottr.png",
@@ -57,6 +367,10 @@ var POSTS = [
 
   {
     date: "2026-12-14",
+    slug: "raycast",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "Raycast vervangt de ingebouwde Spotlight-zoekbalk door een razendsnelle commandobalk die veel meer kan.",
     type: "tip",
     app: "Raycast",
     icon: "icons/raycast.png",
@@ -68,6 +382,10 @@ var POSTS = [
 
   {
     date: "2026-12-07",
+    slug: "cryptomator-versleutelen",
+    topic: "privacy",
+    platform: "beide",
+    intro: "Veel advocaten bewaren stukken in de cloud — iCloud, Dropbox, OneDrive — voor het gemak van overal toegang.",
     type: "tip",
     app: "Cryptomator",
     icon: "icons/cryptomator.png",
@@ -79,6 +397,10 @@ var POSTS = [
 
   {
     date: "2026-11-30",
+    slug: "timing-declarabele-uren",
+    topic: "uren",
+    platform: "Mac",
+    intro: "Declarabele uren bijhouden is een noodzakelijk kwaad: je bent zo verdiept in een zaak dat je vergeet de teller te starten, en achteraf reconstrueren wordt giswerk.",
     type: "tip",
     app: "Timing",
     icon: "icons/timing.png",
@@ -90,6 +412,10 @@ var POSTS = [
 
   {
     date: "2026-11-23",
+    slug: "hazel-downloadmap",
+    topic: "bestanden",
+    platform: "Mac",
+    intro: "Je downloadmap is waarschijnlijk een chaos: bonnetjes, processtukken, scans en screenshots die zich opstapelen tot je er niets meer in terugvindt.",
     type: "tip",
     app: "Hazel",
     icon: "icons/hazel.png",
@@ -101,6 +427,10 @@ var POSTS = [
 
   {
     date: "2026-11-16",
+    slug: "devonthink-dossierstukken",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "Wie jaren praktijk voert, verzamelt bergen digitale stukken: processtukken, jurisprudentie, correspondentie, scans.",
     type: "tip",
     app: "DEVONthink",
     icon: "icons/devonthink.png",
@@ -112,6 +442,10 @@ var POSTS = [
 
   {
     date: "2026-11-09",
+    slug: "tasktab-takenlijst",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "Een advocaat jongleert de hele dag met losse to-do's: een termijn die loopt, een cliënt die teruggebeld moet worden, een stuk dat nog de deur uit moet.",
     type: "tip",
     app: "TaskTab",
     icon: "icons/tasktab.png",
@@ -123,6 +457,10 @@ var POSTS = [
 
   {
     date: "2026-11-02",
+    slug: "alttab-wisselen-tussen-vensters",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "Wie veel stukken tegelijk open heeft — een dagvaarding, het procesdossier, een browser met rechtspraak.nl — kent het ongemak van ⌘-Tab op de Mac: die wisselt tussen apps…",
     type: "tip",
     app: "AltTab",
     icon: "icons/alttab.png",
@@ -134,6 +472,10 @@ var POSTS = [
 
   {
     date: "2026-10-26",
+    slug: "waarom-een-mac",
+    topic: "achtergrond",
+    platform: "Mac",
+    intro: "Ik krijg geregeld de vraag waarom ik mijn praktijk op een Mac voer. Het eerlijke antwoord is een combinatie van rust, veiligheid en samenhang.",
     type: "blog",
     icon: "icons/apple.png",
     title: "Waarom een Mac voor de juridische praktijk?",
@@ -145,6 +487,10 @@ var POSTS = [
 
   {
     date: "2026-10-19",
+    slug: "apple-kaarten",
+    topic: "achtergrond",
+    platform: "beide",
+    intro: "Voor het opzoeken van een adres of de reistijd naar een zitting greep ik vroeger automatisch naar Google Maps.",
     type: "blog",
     icon: "icons/maps.png",
     title: "Waarom ik Apple Kaarten gebruik in plaats van Google Maps",
@@ -154,6 +500,10 @@ var POSTS = [
 
   {
     date: "2026-10-12",
+    slug: "goodnotes-aantekeningen",
+    topic: "documenten",
+    platform: "beide",
+    intro: "Wie het prettig vindt om met de hand aantekeningen te maken, maar het papier wil loslaten, zit met GoodNotes goed — vooral in combinatie met een iPad en een Apple Pencil.",
     type: "tip",
     app: "GoodNotes",
     icon: "icons/goodnotes.png",
@@ -165,6 +515,11 @@ var POSTS = [
 
   {
     date: "2026-10-05",
+    slug: "tekstvervanging-macos",
+    topic: "typen",
+    platform: "Mac",
+    builtin: true,
+    intro: "Voor je een app installeert: macOS heeft zelf een handige tekstvervanging aan boord.",
     type: "tip",
     app: "macOS Tekstvervanging",
     nodisc: true,
@@ -177,6 +532,10 @@ var POSTS = [
 
   {
     date: "2026-09-28",
+    slug: "swish-vensters-ordenen",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "Swish laat je vensters beheren met simpele veegbewegingen op je trackpad.",
     type: "tip",
     app: "Swish",
     icon: "icons/swish.png",
@@ -188,6 +547,10 @@ var POSTS = [
 
   {
     date: "2026-09-21",
+    slug: "onlyoffice",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "OnlyOffice is een gratis kantoorpakket dat opvalt door één ding dat er voor juristen echt toe doet: het gaat goed om met Word-bestanden (.docx) en houdt de opmaak netjes intact.",
     type: "tip",
     app: "OnlyOffice",
     icon: "icons/onlyoffice.png",
@@ -200,6 +563,10 @@ var POSTS = [
 
   {
     date: "2026-09-14",
+    slug: "new-file-menu",
+    topic: "bestanden",
+    platform: "Mac",
+    intro: "Op de Mac is iets simpels verrassend omslachtig: even een leeg tekstbestand of Word-document aanmaken in de map waar je al bent.",
     type: "tip",
     app: "New File Menu",
     icon: "icons/newfilemenu.png",
@@ -211,6 +578,10 @@ var POSTS = [
 
   {
     date: "2026-09-07",
+    slug: "iina-mediaspeler",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "In steeds meer zaken zit beeldmateriaal: camerabeelden, een geluidsopname, een filmpje uit een telefoon.",
     type: "tip",
     app: "IINA",
     icon: "icons/iina.png",
@@ -222,6 +593,10 @@ var POSTS = [
 
   {
     date: "2026-08-31",
+    slug: "folder-quick-look",
+    topic: "bestanden",
+    platform: "Mac",
+    intro: "De spatiebalk-voorvertoning (Quick Look) van de Mac is heerlijk: selecteer een bestand in Finder, druk op de spatiebalk en je ziet meteen een grote voorvertoning — zonder het…",
     type: "tip",
     app: "Folder Quick Look",
     icon: "icons/folderquicklook.png",
@@ -233,6 +608,10 @@ var POSTS = [
 
   {
     date: "2026-08-24",
+    slug: "folder-peek",
+    topic: "bestanden",
+    platform: "Mac",
+    intro: "Sommige mappen open je de hele dag door: 'Lopende zaken', je map met modellen en standaardbrieven, of de downloadmap waar binnenkomende stukken landen.",
     type: "tip",
     app: "Folder Peek",
     icon: "icons/folderpeek.png",
@@ -244,6 +623,10 @@ var POSTS = [
 
   {
     date: "2026-08-17",
+    slug: "dockdoor-vensters",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "Op Windows zie je miniaturen van open vensters als je met de muis over een programma in de taakbalk gaat.",
     type: "tip",
     app: "DockDoor",
     icon: "icons/dockdoor.png",
@@ -255,6 +638,10 @@ var POSTS = [
 
   {
     date: "2026-08-10",
+    slug: "daisydisk-schijfruimte",
+    topic: "bestanden",
+    platform: "Mac",
+    intro: "Op een gegeven moment is je schijf vol, en macOS vertelt je niet duidelijk waardoor.",
     type: "tip",
     app: "DaisyDisk",
     icon: "icons/daisydisk.png",
@@ -266,6 +653,10 @@ var POSTS = [
 
   {
     date: "2026-08-03",
+    slug: "cotypist-tekstsuggesties",
+    topic: "typen",
+    platform: "Mac",
+    intro: "Wie op de telefoon gewend is aan woordvoorspelling, mist dat soms op de Mac.",
     type: "tip",
     app: "Cotypist",
     icon: "icons/cotypist.png",
@@ -277,6 +668,10 @@ var POSTS = [
 
   {
     date: "2026-07-27",
+    slug: "macwhisper-audio-uitschrijven",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "MacWhisper zet audio om in tekst met het Whisper-model van OpenAI — maar dan volledig op je eigen Mac.",
     type: "tip",
     app: "MacWhisper",
     icon: "icons/macwhisper.png",
@@ -288,6 +683,10 @@ var POSTS = [
 
   {
     date: "2026-07-13",
+    slug: "pdf-expert",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "Het halve juridische werk speelt zich af in pdf-bestanden, en de standaard Voorvertoning van macOS schiet daarbij vaak tekort.",
     type: "tip",
     app: "PDF Expert",
     icon: "icons/pdfexpert.png",
@@ -299,6 +698,10 @@ var POSTS = [
 
   {
     date: "2026-07-06",
+    slug: "owlocr-tekst-uit-scans",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "Veel stukken komen binnen als scan of foto: een ingescand proces-verbaal, een schermafdruk, een gefotografeerde brief.",
     type: "tip",
     app: "OwlOCR",
     icon: "icons/owlocr.png",
@@ -310,6 +713,10 @@ var POSTS = [
 
   {
     date: "2026-06-29",
+    slug: "atext-standaardteksten",
+    topic: "typen",
+    platform: "Mac",
+    intro: "Als advocaat typ je dezelfde zinnen eindeloos opnieuw: je adresgegevens, een vaste slotformule, de aanhef aan een rechtbank, je rekeningnummer met vermelding van het…",
     type: "tip",
     app: "aText",
     icon: "icons/atext.png",
@@ -322,6 +729,10 @@ var POSTS = [
 
   {
     date: "2026-06-22",
+    slug: "ice-menubalk",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "Hoe meer apps je gebruikt, hoe voller de menubalk bovenin je scherm raakt — met als gevolg dat je de iconen die je écht nodig hebt niet meer terugvindt.",
     type: "tip",
     app: "Ice",
     icon: "icons/ice.png",
@@ -333,6 +744,9 @@ var POSTS = [
 
   {
     date: "2026-06-19",
+    slug: "welkom",
+    topic: "achtergrond",
+    intro: "Op deze pagina deel ik nieuws over mijn eigen apps én tips over andere apps die nuttig kunnen zijn in de juridische praktijk.",
     type: "blog",
     title: "Welkom",
     body: `<p>Op deze pagina deel ik nieuws over mijn eigen apps én tips over andere apps die nuttig kunnen zijn in de juridische praktijk.</p>

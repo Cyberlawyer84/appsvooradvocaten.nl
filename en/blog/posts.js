@@ -12,6 +12,14 @@
      app:    "Name of the app"
      link:   "https://..."           (to the app or website)
 
+   The new blog page also uses:
+     slug:     "short-name"          (the address: /en/blog/short-name/)
+     topic:    documenten, bestanden, bediening, typen, privacy, uren or achtergrond
+     platform: "Mac", "iPhone" or "beide" (both)
+     builtin:  true                  (only if it's already on the device)
+     intro:    "One or two sentences" (on the card and when sharing)
+   After every change, run:  node blog/maak-paginas.js
+
    To add a post: copy a whole block (including the comma), paste it in and
    edit the fields. The newest one automatically appears at the top.
 
@@ -23,7 +31,301 @@
 var POSTS = [
 
   {
+    date: "2027-04-12",
+    slug: "focus",
+    topic: "bediening",
+    platform: "iPhone",
+    builtin: true,
+    intro: "A phone buzzing during a hearing is embarrassing. Turning everything off isn't ideal either, because then you miss the one call that does matter.",
+    type: "tip",
+    app: "Focus",
+    nodisc: true,
+    icon: "/blog/icons/settings.png",
+    title: "One Focus for court, another for the office",
+    body: `<p>A phone buzzing during a hearing is embarrassing. Turning everything off isn't ideal either, because then you miss the one call that does matter. A Focus lets you decide who and what may interrupt you in each situation.</p>
+<p><strong>How to create a "Court" Focus</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Go to "Settings" > "Focus" and tap the plus button.</li><li>Choose a custom Focus and call it "Court".</li><li>Choose who may reach you, for instance only your assistant.</li><li>Leave out all apps, or choose only what you really need.</li></ol>
+<img src="/blog/img/focus-en.png" alt="Example of a Focus for court and a Focus for the office" width="1360" height="566" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>You turn the Focus on from Control Center. With "Add Schedule" it can also happen by itself: at a set time or in a certain place, such as the court you visit most.</p>
+<p><strong>For the office,</strong> a second Focus works well. Let only work apps through, and use a Focus filter to show your work calendar. In the evening, do the opposite.</p>
+<p><strong>Not sure it's set up right?</strong> Have someone call you while the Focus is on. And in court, just to be safe, switch your phone to silent as well.</p>`
+  },
+
+  {
+    date: "2027-04-05",
+    slug: "text-from-photo",
+    topic: "typen",
+    platform: "iPhone",
+    builtin: true,
+    intro: "Retyping a case number from a letter is tedious, and it's easy to make a mistake.",
+    type: "tip",
+    app: "Live Text",
+    nodisc: true,
+    icon: "/blog/icons/photos.png",
+    title: "Copy text from a photo with your iPhone",
+    body: `<p>Retyping a case number from a letter is tedious, and it's easy to make a mistake. Your iPhone can read the text in a photo, so you can simply copy it. Apple calls this Live Text.</p>
+<p><strong>How it works</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Take a photo of the letter or open an existing photo.</li><li>Touch and hold a word in the photo.</li><li>Drag the blue dots until you have everything you need.</li><li>Tap "Copy" and paste the text into an email or note.</li></ol>
+<img src="/blog/img/livetekst-en.png" alt="A sample letter with the case number selected for copying" width="1360" height="656" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>Is there a phone number or email address in the photo? Tap it to call or email right away. You can also have text translated on the spot, which is handy for a document in another language. For official use you still need a sworn translation, of course.</p>
+<p><strong>Not working?</strong> Go to "Settings" > "General" > "Language & Region" and check that "Live Text" is turned on.</p>
+<p><strong>Always check numbers.</strong> A 1 and a 7, or a 0 and an O, sometimes get mixed up, especially in a blurry photo.</p>`
+  },
+
+  {
+    date: "2027-03-29",
+    slug: "screenshots",
+    topic: "typen",
+    platform: "Mac",
+    builtin: true,
+    intro: "Capturing a post on a website, forwarding an error message, showing part of a document: with these keys you're done in a second.",
+    type: "tip",
+    app: "Screenshot",
+    nodisc: true,
+    icon: "/blog/icons/screenshot.png",
+    title: "Taking screenshots: four key combinations worth knowing",
+    body: `<p>Capturing a post on a website, forwarding an error message, showing part of a document: with these keys you're done in a second.</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Shift + Command + 3:</strong> your whole screen.</li><li><strong>Shift + Command + 4:</strong> part of your screen. Drag a box around what you need.</li><li><strong>Shift + Command + 4, then the space bar:</strong> a single window, neatly cut out. Click the window.</li><li><strong>Shift + Command + 5:</strong> a bar with all options, including recording your screen.</li></ul>
+<img src="/blog/img/schermafbeelding-en.png" alt="Overview of the four screenshot key combinations" width="1360" height="744" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>The handiest trick:</strong> hold down Control as well. The image then goes to your clipboard instead of your desktop. You paste it straight into an email or document, and your desktop stays empty.</p>
+<p>Prefer to keep the images in a fixed folder? Press Shift + Command + 5 and choose another location under "Options".</p>
+<p><strong>Using a screenshot as evidence?</strong> Make sure the web address and date are visible, and keep the original file. If you want to add arrows or make names unreadable, take a look at Shottr, which I covered earlier.</p>`
+  },
+
+  {
+    date: "2027-03-22",
+    slug: "clipboard-history",
+    topic: "typen",
+    platform: "Mac",
+    builtin: true,
+    intro: "You copy a case number, then an address, and the case number is gone. Since macOS Tahoe (version 26), your Mac remembers what you copied earlier.",
+    type: "tip",
+    app: "Spotlight",
+    nodisc: true,
+    icon: "/blog/icons/spotlight.png",
+    title: "Clipboard history is now built into your Mac",
+    body: `<p>You copy a case number, then an address, and the case number is gone. Since macOS Tahoe (version 26), your Mac remembers what you copied earlier. You'll find it in Spotlight, your Mac's search bar.</p>
+<p><strong>How it works</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Press Command + Space to open Spotlight.</li><li>Press Command + 4. The first time, your Mac may ask whether you want to allow this.</li><li>You see a list of what you copied. Type a word to search.</li><li>Choose what you need and use it again.</li></ol>
+<img src="/blog/img/klembord-en.png" alt="The keys for Spotlight and the clipboard, with a list of copied text" width="1360" height="543" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Think about confidentiality.</strong> Anything you copy can end up in that list, including client data. In "System Settings" > "Spotlight" you can set how long the history is kept, clear it, or turn it off altogether. I would choose a short period.</p>
+<p>I previously wrote about Maccy, which does the same thing. If you want to pin snippets or exclude certain apps, Maccy is still the better choice. For everyday use, the built-in version is enough.</p>`
+  },
+
+  {
+    date: "2027-03-15",
+    slug: "smart-folders",
+    topic: "bestanden",
+    platform: "Mac",
+    builtin: true,
+    intro: "A Smart Folder is really a saved search. You don't move anything: the folder automatically shows every file that meets your conditions, wherever it is stored.",
+    type: "tip",
+    app: "Finder",
+    nodisc: true,
+    icon: "/blog/icons/finder.png",
+    title: "Smart Folders: the right documents, always together",
+    body: `<p>A Smart Folder is really a saved search. You don't move anything: the folder automatically shows every file that meets your conditions, wherever it is stored.</p>
+<p><strong>Example: all PDFs from the last seven days</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open the Finder and choose "File" > "New Smart Folder".</li><li>Click the plus button at the top right.</li><li>As the first condition, choose that the kind is PDF.</li><li>Click the plus again and choose that the file was modified within the last seven days.</li><li>Click "Save" and leave "Add To Sidebar" turned on.</li></ol>
+<img src="/blog/img/slimmemap-en.png" alt="Conditions on the left, matching PDFs from different folders on the right" width="1360" height="543" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>The folder now appears on the left of every Finder window and keeps itself up to date.</p>
+<p><strong>More ideas for the office:</strong></p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>all documents with a particular case number in the name;</li><li>large files you haven't opened for a year;</li><li>all Word files you worked on this week.</li></ul>
+<p><strong>Note:</strong> if you delete a file in a Smart Folder, you delete the real file. If you delete the Smart Folder itself, your files stay where they are.</p>`
+  },
+
+  {
+    date: "2027-03-08",
+    slug: "combine-pdfs",
+    topic: "documenten",
+    platform: "Mac",
+    builtin: true,
+    intro: "Filing a court document with its exhibits as a single file? Don't upload your documents to a random website that merges PDFs: you'd be handing over case files.",
+    type: "tip",
+    app: "Preview",
+    nodisc: true,
+    icon: "/blog/icons/preview.png",
+    title: "Combine PDFs without extra software",
+    body: `<p>Filing a court document with its exhibits as a single file? Don't upload your documents to a random website that merges PDFs: you'd be handing over case files. Your Mac can do it by itself.</p>
+<p><strong>How it works</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open the first PDF in Preview and choose "File" > "Duplicate". That keeps your original as it is.</li><li>Choose "View" > "Thumbnails". You now see all pages on the left.</li><li>Drag the next PDF from the Finder to the spot in that column where it belongs.</li><li>Drag pages up or down to change the order.</li><li>One page too many? Select it and press the Delete key.</li><li>Save the file under a new name.</li></ol>
+<img src="/blog/img/samenvoegen-en.png" alt="A PDF is dragged between pages 1 and 2 in the thumbnail column" width="1360" height="820" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Watch where you drop it.</strong> Afterwards, check in the column that all pages are there and in the right place. If you often create large bundles with bookmarks or page numbers, an app like PDF Expert is more convenient.</p>`
+  },
+
+  {
+    date: "2027-03-01",
+    slug: "rename-files",
+    topic: "bestanden",
+    platform: "Mac",
+    builtin: true,
+    intro: "You have a folder full of files with names like \"scan0043.pdf\", and they need to be called \"Exhibit 1\", \"Exhibit 2\" and so on.",
+    type: "tip",
+    app: "Finder",
+    nodisc: true,
+    icon: "/blog/icons/finder.png",
+    title: "Rename twenty exhibits in ten seconds",
+    body: `<p>You have a folder full of files with names like "scan0043.pdf", and they need to be called "Exhibit 1", "Exhibit 2" and so on. You don't have to do that one by one. The Finder does it in one go.</p>
+<p><strong>How it works</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Put the files in the right order and select them all.</li><li>Right-click them and choose "Rename".</li><li>In the menu at the top left, choose "Format".</li><li>Under "Name Format", choose "Name and Index".</li><li>Under "Custom Format", type "Exhibit" followed by a space, and choose the number to start with.</li><li>Check the example at the bottom and click "Rename".</li></ol>
+<img src="/blog/img/hernoemen-en.png" alt="The old file names on the left, Exhibit 1 to 4 on the right" width="1360" height="635" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>The same window also lets you replace or add text. That way you can put a case number in front of every file name at once.</p>
+<p><strong>Did it go wrong?</strong> Press Command + Z and all the old names are back. Check the order in particular, because that's where things usually go wrong.</p>`
+  },
+
+  {
+    date: "2027-02-22",
+    slug: "shortcuts",
+    topic: "bediening",
+    platform: "beide",
+    builtin: true,
+    intro: "Your Mac and iPhone come with an app many people never open: Shortcuts.",
+    type: "tip",
+    app: "Shortcuts",
+    nodisc: true,
+    icon: "/blog/icons/shortcuts.png",
+    title: "Shortcuts: let your Mac and iPhone do the boring work",
+    body: `<p>Your Mac and iPhone come with an app many people never open: Shortcuts. It puts things you do over and over behind a single button. You don't need to know how to program. You stack blocks on top of each other, and each block does one thing.</p>
+<p><strong>What you can do with it in practice</strong></p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>On your way to court:</strong> one tap messages your office, turns on a Focus and opens the route.</li><li><strong>Photos to PDF:</strong> select a few photos of documents and turn them into one PDF.</li><li><strong>Shrink a PDF:</strong> reduce the size of an attachment that's too big to email.</li><li><strong>Text from an image:</strong> photograph a letter and put the text straight on your clipboard.</li></ul>
+<img src="/blog/img/opdrachten-en.png" alt="The example shortcut: receive photos, turn them into a PDF and save it" width="702" height="594" loading="lazy" style="display:block;width:100%;max-width:360px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Your first shortcut in five minutes</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open Shortcuts on your iPhone and tap the plus button. If you see a box asking you to describe your shortcut, tap "Edit".</li><li>Search for "Make PDF" and add that action. Add "Save File" below it.</li><li>Tap the i button at the bottom and turn on "Show in Share Sheet".</li><li>Next to "Make PDF from", tap "Input" and choose "Shortcut Input".</li><li>Tap the name at the top and call the shortcut something like "Make PDF".</li><li>In Photos, select a few photos, tap the share button and choose your shortcut.</li></ol>
+<p>On the Mac you can also pin a shortcut to the menu bar or use it as a Quick Action in the Finder. Don't feel like building one yourself? The Gallery has ready-made examples.</p>
+<p><strong>Automations</strong> go even further. They start a shortcut by themselves, for example at a set time or when you arrive at the office.</p>
+<p><strong>Two tips.</strong> Start small, with one thing you do every day. And with shortcuts made by others, first check which blocks are inside, because a shortcut can also send data.</p>`
+  },
+
+  {
+    date: "2027-02-15",
+    slug: "lock-apps-iphone",
+    topic: "privacy",
+    platform: "iPhone",
+    builtin: true,
+    intro: "You show someone a photo or hand over your phone for a moment. One swipe away are your messages and email.",
+    type: "tip",
+    app: "iPhone",
+    nodisc: true,
+    icon: "/blog/icons/settings.png",
+    title: "Lock or hide apps on your iPhone",
+    body: `<p>You show someone a photo or hand over your phone for a moment. One swipe away are your messages and email. That's why you can lock apps individually, so they only open with your face, fingerprint or passcode.</p>
+<p><strong>How to lock an app</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Touch and hold the app's icon on your Home Screen.</li><li>Tap "Require Face ID". On some devices it says "Require Touch ID" or "Require Passcode".</li><li>Confirm your choice.</li></ol>
+<img src="/blog/img/vergrendelen-en.png" alt="The two choices: lock an app, or hide it as well" width="1360" height="533" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>The contents of a locked app no longer show up in notifications and search results either. Exactly what you want when your phone is on the table during a meeting.</p>
+<p><strong>Hiding goes one step further.</strong> If you choose "Hide and Require Face ID", the app disappears from your Home Screen and moves to the "Hidden" folder in the App Library. Note that a hidden app no longer sends notifications. Apple's built-in apps can't be hidden.</p>
+<p>My advice: at the very least, lock the apps you use to communicate with clients.</p>`
+  },
+
+  {
+    date: "2027-02-08",
+    slug: "scan-documents-iphone",
+    topic: "documenten",
+    platform: "iPhone",
+    builtin: true,
+    intro: "A document handed to you in court, a signed power of attorney, a receipt: your iPhone turns it into a tidy PDF.",
+    type: "tip",
+    app: "Notes and Files",
+    nodisc: true,
+    icon: "/blog/icons/notes.png",
+    title: "Scan documents with your iPhone, no extra app needed",
+    body: `<p>A document handed to you in court, a signed power of attorney, a receipt: your iPhone turns it into a tidy PDF. You don't need a separate scanning app.</p>
+<p><strong>Straight into a folder as a PDF</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open the Files app.</li><li>Tap the button with the three dots and choose "Scan Documents".</li><li>Hold your iPhone above the paper. The picture is taken and straightened automatically.</li><li>Scan the next pages and save everything as one file in the folder you want.</li></ol>
+<img src="/blog/img/scannen-en.png" alt="The menu in the Files app with the Scan Documents option" width="702" height="521" loading="lazy" style="display:block;width:100%;max-width:360px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Or in a note</strong>: open a note, tap the paperclip and choose "Scan Documents". Handy if you want to add comments right away. You can also sign a scan in Notes.</p>
+<p><strong>For a good scan:</strong> put the paper on a dark surface, use light from the side, and choose black and white if it's only text. Give the file a clear name straight away, because you'll never find "Scanned Document 14" again.</p>`
+  },
+
+  {
+    date: "2027-02-01",
+    slug: "share-photo-without-location",
+    topic: "privacy",
+    platform: "iPhone",
+    builtin: true,
+    intro: "Your iPhone stores where most photos were taken. If you send such a photo on, the recipient can see that place.",
+    type: "tip",
+    app: "Photos",
+    nodisc: true,
+    icon: "/blog/icons/photos.png",
+    title: "Share a photo without sharing where you took it",
+    body: `<p>Your iPhone stores where most photos were taken. If you send such a photo on, the recipient can see that place. With a photo taken at a client's home, you don't want that.</p>
+<p><strong>Per photo, just before sharing</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open Photos and select the photo or photos.</li><li>Tap the share button.</li><li>Tap "Options" at the top.</li><li>Turn off "Location" and share the photo as usual.</li></ol>
+<img src="/blog/img/fotolocatie-en.png" alt="The Options screen in Photos, with Location turned off" width="702" height="693" loading="lazy" style="display:block;width:100%;max-width:360px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p>The photo on your own phone doesn't change. Only the copy you send no longer contains a location.</p>
+<p><strong>Prefer never to store a location?</strong> Go to "Settings" > "Privacy & Security" > "Location Services" > "Camera" and choose "Never". This only applies to new photos. Bear in mind that a location can also be useful, for instance if you later need to show where a photo was taken.</p>`
+  },
+
+  {
+    date: "2027-01-25",
+    slug: "password-protect-a-pdf",
+    topic: "privacy",
+    platform: "Mac",
+    builtin: true,
+    intro: "Sometimes you need to email a document that not everyone should be able to open.",
+    type: "tip",
+    app: "Preview",
+    nodisc: true,
+    icon: "/blog/icons/preview.png",
+    title: "Protect a PDF with a password",
+    body: `<p>Sometimes you need to email a document that not everyone should be able to open. You don't need extra software for that: Preview can put a password on a PDF.</p>
+<p><strong>How it works</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open the PDF in Preview and choose "File" > "Export".</li><li>Give the file a different name, so your original stays unprotected.</li><li>Click "Permissions".</li><li>Turn on the option that requires a password to open the document, and enter it twice.</li><li>Enter an owner password as well. It controls who may print, copy or change the document.</li><li>Confirm and click "Save".</li></ol>
+<img src="/blog/img/wachtwoord-en.png" alt="Send the file by email and the password by phone or text" width="1360" height="609" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Never send the password in the same email.</strong> Pass it on by phone or text message. Keep a copy yourself, for example in the Passwords app.</p>
+<p>A password is a useful extra lock, not a replacement for secure email. If your firm uses a service for that, keep using it for sensitive documents.</p>`
+  },
+
+  {
+    date: "2027-01-18",
+    slug: "redact-a-pdf",
+    topic: "privacy",
+    platform: "Mac",
+    builtin: true,
+    intro: "Drawing a black box over a name looks safe, but it often isn't. The text is still underneath and can be revealed with a simple copy and paste.",
+    type: "tip",
+    app: "Preview",
+    nodisc: true,
+    icon: "/blog/icons/preview.png",
+    title: "How to properly redact a PDF on your Mac",
+    body: `<p>Drawing a black box over a name looks safe, but it often isn't. The text is still underneath and can be revealed with a simple copy and paste. Preview, the app your Mac uses to open PDFs, has a feature that really removes the text: "Redact".</p>
+<p><strong>How it works</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Open the PDF in Preview and first choose "File" > "Duplicate". Preview saves changes automatically, so always work on a copy.</li><li>Choose "Tools" > "Redact".</li><li>Drag across the text you want to remove. It turns black.</li><li>Save the document and close it. The text is only permanently removed once you close it.</li></ol>
+<img src="/blog/img/zwartlakken-en.png" alt="On the left the name under the black box can still be copied, on the right it is really gone" width="1360" height="590" loading="lazy" style="display:block;width:100%;max-width:620px;height:auto;margin:1.25rem auto;border-radius:12px;border:1px solid var(--brd)">
+<p><strong>Always check the result.</strong> Open the copy again, press Command + F to search for the name you redacted, and try to copy the text under a black box. If nothing turns up, it worked. Take extra care with scanned documents, and don't forget the file name: it often contains a name too.</p>`
+  },
+
+  {
+    date: "2027-01-11",
+    slug: "clean-up-zip-files",
+    topic: "bestanden",
+    platform: "Mac",
+    builtin: true,
+    intro: "You receive a case file as a zip, double-click it, and the folder of documents appears.",
+    type: "tip",
+    app: "Archive Utility",
+    nodisc: true,
+    icon: "/blog/icons/archiveringshulp.png",
+    title: "No more duplicate zip files in your Downloads folder",
+    body: `<p>You receive a case file as a zip, double-click it, and the folder of documents appears. But the zip file itself stays right next to it. A few months later, your Downloads folder is full of files you unpacked long ago. Your Mac can tidy that up for you. The setting has been around for years, but it sits in an app almost nobody ever opens.</p>
+<p><strong>How to set it up</strong></p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75">
+<li>Press Command + Space, type "Archive Utility" and press Enter. No window appears, only a menu bar at the top.</li>
+<li>Press Command + comma to open the settings.</li>
+<li>Next to "After expanding", choose "move archive to Trash".</li>
+</ol>
+<p>That's it. From now on, double-clicking a zip file leaves you with just the unpacked folder.</p>
+<p>The same menu also offers "delete archive", which removes the zip file straight away. I recommend the Trash: if you do need the original, you can simply get it back. If you want the Trash to empty itself, go to the Finder settings and, under "Advanced", turn on removing items after 30 days.</p>
+<p>Want to go further and have other downloads sorted automatically too? Take a look at Hazel, which I covered earlier. The idea for this tip came from <a href="https://9to5mac.com/2026/12/11/this-one-macos-setting-has-made-my-downloads-folder-much-less-cluttered/">9to5Mac</a>.</p>`
+  },
+
+  {
     date: "2027-01-04",
+    slug: "soulver-calculations",
+    topic: "uren",
+    platform: "Mac",
+    intro: "Sometimes you just want to work something out quickly without setting up a spreadsheet: a sum of items, an interest amount, a split of costs.",
     type: "tip",
     app: "Soulver",
     icon: "/blog/icons/soulver.png",
@@ -35,6 +337,10 @@ var POSTS = [
 
   {
     date: "2026-12-28",
+    slug: "maccy-clipboard-history",
+    topic: "typen",
+    platform: "Mac",
+    intro: "How often do you copy something, paste something else over it, and lose that first thing?",
     type: "tip",
     app: "Maccy",
     icon: "/blog/icons/maccy.png",
@@ -46,6 +352,10 @@ var POSTS = [
 
   {
     date: "2026-12-21",
+    slug: "shottr-screenshots",
+    topic: "typen",
+    platform: "Mac",
+    intro: "Taking a screenshot on a Mac is easy, but actually doing something with it — adding an arrow, highlighting a passage, wiping out sensitive data — is cumbersome with the…",
     type: "tip",
     app: "Shottr",
     icon: "/blog/icons/shottr.png",
@@ -57,6 +367,10 @@ var POSTS = [
 
   {
     date: "2026-12-14",
+    slug: "raycast",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "Raycast replaces the built-in Spotlight search bar with a lightning-fast command bar that can do much more.",
     type: "tip",
     app: "Raycast",
     icon: "/blog/icons/raycast.png",
@@ -68,6 +382,10 @@ var POSTS = [
 
   {
     date: "2026-12-07",
+    slug: "cryptomator-encryption",
+    topic: "privacy",
+    platform: "beide",
+    intro: "Many lawyers keep documents in the cloud — iCloud, Dropbox, OneDrive — for the convenience of access anywhere.",
     type: "tip",
     app: "Cryptomator",
     icon: "/blog/icons/cryptomator.png",
@@ -79,6 +397,10 @@ var POSTS = [
 
   {
     date: "2026-11-30",
+    slug: "timing-billable-hours",
+    topic: "uren",
+    platform: "Mac",
+    intro: "Tracking billable hours is a necessary evil: you're so absorbed in a case that you forget to start the timer, and reconstructing it afterwards becomes guesswork.",
     type: "tip",
     app: "Timing",
     icon: "/blog/icons/timing.png",
@@ -90,6 +412,10 @@ var POSTS = [
 
   {
     date: "2026-11-23",
+    slug: "hazel-downloads-folder",
+    topic: "bestanden",
+    platform: "Mac",
+    intro: "Your Downloads folder is probably a mess: receipts, pleadings, scans and screenshots piling up until you can't find anything.",
     type: "tip",
     app: "Hazel",
     icon: "/blog/icons/hazel.png",
@@ -101,6 +427,10 @@ var POSTS = [
 
   {
     date: "2026-11-16",
+    slug: "devonthink-case-documents",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "Anyone who practices law for years accumulates mountains of digital documents: pleadings, case law, correspondence, scans.",
     type: "tip",
     app: "DEVONthink",
     icon: "/blog/icons/devonthink.png",
@@ -112,6 +442,10 @@ var POSTS = [
 
   {
     date: "2026-11-09",
+    slug: "tasktab-to-do-list",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "A lawyer juggles loose to-dos all day long: a deadline that's running, a client who needs a call back, a document that still has to go out.",
     type: "tip",
     app: "TaskTab",
     icon: "/blog/icons/tasktab.png",
@@ -123,6 +457,10 @@ var POSTS = [
 
   {
     date: "2026-11-02",
+    slug: "alttab-switch-windows",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "Anyone who keeps lots of documents open at once — a writ of summons, the case file, a browser with case law — knows the annoyance of ⌘-Tab on the Mac: it switches between…",
     type: "tip",
     app: "AltTab",
     icon: "/blog/icons/alttab.png",
@@ -134,6 +472,10 @@ var POSTS = [
 
   {
     date: "2026-10-26",
+    slug: "why-a-mac",
+    topic: "achtergrond",
+    platform: "Mac",
+    intro: "I regularly get asked why I run my practice on a Mac. The honest answer is a combination of calm, security and coherence.",
     type: "blog",
     icon: "/blog/icons/apple.png",
     title: "Why a Mac for legal practice?",
@@ -145,6 +487,10 @@ var POSTS = [
 
   {
     date: "2026-10-19",
+    slug: "apple-maps",
+    topic: "achtergrond",
+    platform: "beide",
+    intro: "To look up an address or the travel time to a hearing I used to reach automatically for Google Maps.",
     type: "blog",
     icon: "/blog/icons/maps.png",
     title: "Why I use Apple Maps instead of Google Maps",
@@ -154,6 +500,10 @@ var POSTS = [
 
   {
     date: "2026-10-12",
+    slug: "goodnotes-handwritten-notes",
+    topic: "documenten",
+    platform: "beide",
+    intro: "Anyone who likes taking notes by hand but wants to let go of paper will find GoodNotes a good fit — especially in combination with an iPad and an Apple Pencil.",
     type: "tip",
     app: "GoodNotes",
     icon: "/blog/icons/goodnotes.png",
@@ -165,6 +515,11 @@ var POSTS = [
 
   {
     date: "2026-10-05",
+    slug: "text-replacement-macos",
+    topic: "typen",
+    platform: "Mac",
+    builtin: true,
+    intro: "Before you install an app: macOS has a handy text replacement feature of its own on board.",
     type: "tip",
     app: "macOS Text Replacement",
     nodisc: true,
@@ -177,6 +532,10 @@ var POSTS = [
 
   {
     date: "2026-09-28",
+    slug: "swish-arrange-windows",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "Swish lets you manage windows with simple swipe gestures on your trackpad.",
     type: "tip",
     app: "Swish",
     icon: "/blog/icons/swish.png",
@@ -188,6 +547,10 @@ var POSTS = [
 
   {
     date: "2026-09-21",
+    slug: "onlyoffice",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "OnlyOffice is a free office suite that stands out for one thing that really matters to legal professionals: it handles Word files (.docx) well and keeps the formatting neatly…",
     type: "tip",
     app: "OnlyOffice",
     icon: "/blog/icons/onlyoffice.png",
@@ -200,6 +563,10 @@ var POSTS = [
 
   {
     date: "2026-09-14",
+    slug: "new-file-menu",
+    topic: "bestanden",
+    platform: "Mac",
+    intro: "On the Mac, something simple is surprisingly cumbersome: quickly creating an empty text file or Word document in the folder you're already in.",
     type: "tip",
     app: "New File Menu",
     icon: "/blog/icons/newfilemenu.png",
@@ -211,6 +578,10 @@ var POSTS = [
 
   {
     date: "2026-09-07",
+    slug: "iina-media-player",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "More and more cases involve visual material: camera footage, an audio recording, a clip from a phone.",
     type: "tip",
     app: "IINA",
     icon: "/blog/icons/iina.png",
@@ -222,6 +593,10 @@ var POSTS = [
 
   {
     date: "2026-08-31",
+    slug: "folder-quick-look",
+    topic: "bestanden",
+    platform: "Mac",
+    intro: "The Mac's space-bar preview (Quick Look) is wonderful: select a file in Finder, press the space bar and you instantly see a large preview — without opening the program.",
     type: "tip",
     app: "Folder Quick Look",
     icon: "/blog/icons/folderquicklook.png",
@@ -233,6 +608,10 @@ var POSTS = [
 
   {
     date: "2026-08-24",
+    slug: "folder-peek",
+    topic: "bestanden",
+    platform: "Mac",
+    intro: "Some folders you open all day long: 'Active cases', your folder with templates and standard letters, or the download folder where incoming documents land.",
     type: "tip",
     app: "Folder Peek",
     icon: "/blog/icons/folderpeek.png",
@@ -244,6 +623,10 @@ var POSTS = [
 
   {
     date: "2026-08-17",
+    slug: "dockdoor-windows",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "On Windows you see thumbnails of open windows when you hover the mouse over a program in the taskbar.",
     type: "tip",
     app: "DockDoor",
     icon: "/blog/icons/dockdoor.png",
@@ -255,6 +638,10 @@ var POSTS = [
 
   {
     date: "2026-08-10",
+    slug: "daisydisk-disk-space",
+    topic: "bestanden",
+    platform: "Mac",
+    intro: "At some point your disk is full, and macOS doesn't clearly tell you what's causing it.",
     type: "tip",
     app: "DaisyDisk",
     icon: "/blog/icons/daisydisk.png",
@@ -266,6 +653,10 @@ var POSTS = [
 
   {
     date: "2026-08-03",
+    slug: "cotypist-text-suggestions",
+    topic: "typen",
+    platform: "Mac",
+    intro: "Anyone used to word prediction on their phone sometimes misses it on the Mac.",
     type: "tip",
     app: "Cotypist",
     icon: "/blog/icons/cotypist.png",
@@ -277,6 +668,10 @@ var POSTS = [
 
   {
     date: "2026-07-27",
+    slug: "macwhisper-transcribe-audio",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "MacWhisper converts audio into text with OpenAI's Whisper model — but entirely on your own Mac.",
     type: "tip",
     app: "MacWhisper",
     icon: "/blog/icons/macwhisper.png",
@@ -288,6 +683,10 @@ var POSTS = [
 
   {
     date: "2026-07-13",
+    slug: "pdf-expert",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "Half of legal work takes place in PDF files, and the standard Preview in macOS often falls short there.",
     type: "tip",
     app: "PDF Expert",
     icon: "/blog/icons/pdfexpert.png",
@@ -299,6 +698,10 @@ var POSTS = [
 
   {
     date: "2026-07-06",
+    slug: "owlocr-text-from-scans",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "Many documents come in as a scan or photo: a scanned police report, a screenshot, a photographed letter.",
     type: "tip",
     app: "OwlOCR",
     icon: "/blog/icons/owlocr.png",
@@ -310,6 +713,10 @@ var POSTS = [
 
   {
     date: "2026-06-29",
+    slug: "atext-standard-text",
+    topic: "typen",
+    platform: "Mac",
+    intro: "As a lawyer you type the same sentences over and over: your address details, a fixed closing formula, the salutation to a court, your account number with a reference to the…",
     type: "tip",
     app: "aText",
     icon: "/blog/icons/atext.png",
@@ -322,6 +729,10 @@ var POSTS = [
 
   {
     date: "2026-06-22",
+    slug: "ice-menu-bar",
+    topic: "bediening",
+    platform: "Mac",
+    intro: "The more apps you use, the more crowded the menu bar at the top of your screen gets — with the result that you can no longer find the icons you really need.",
     type: "tip",
     app: "Ice",
     icon: "/blog/icons/ice.png",
@@ -333,6 +744,9 @@ var POSTS = [
 
   {
     date: "2026-06-19",
+    slug: "welcome",
+    topic: "achtergrond",
+    intro: "On this page I share news about my own apps as well as tips about other apps that can be useful in legal practice.",
     type: "blog",
     title: "Welcome",
     body: `<p>On this page I share news about my own apps as well as tips about other apps that can be useful in legal practice.</p>
