@@ -501,11 +501,13 @@ var POSTS = [
     icon: "icons/maps.png",
     title: "Waarom ik Apple Kaarten gebruik",
     body: `<p>Een adres opzoeken, of de reistijd naar een zitting: ooit greep ik automatisch naar Google Maps. Nu niet meer. Mijn standaard is <a href="https://www.apple.com/maps/">Apple Kaarten</a>.</p>
-<p>De belangrijkste reden is privacy.</p>
+<p>Daar heb ik twee redenen voor: privacy en de betere interface.</p>
+<p>Eerst de privacy.</p>
 <p>Wie ergens een route naartoe zoekt, vertelt waar hij heen gaat. Bij een advocaat kan dat een cliënt zijn, een penitentiaire inrichting of een wederpartij. Apple koppelt die zoekopdrachten niet aan je account, maar aan willekeurige codes die steeds wisselen. De precieze locatie van waaruit je zocht, wordt <a href="https://www.apple.com/privacy/features/">binnen 24 uur vervangen door een minder precieze</a>. Apple heeft dus geen profiel van waar je bent geweest en wat je hebt gezocht. Voor wie beroepshalve met vertrouwelijke zaken werkt, hoort dat zo.</p>
+<p>Dan de interface. Die is bij Apple Kaarten gewoon beter. Voor iets wat je elke dag gebruikt, is dat geen bijzaak.</p>
 <p>Google Maps is nog steeds beter in uitgebreide bedrijfsinformatie en reviews. Zoek je een restaurant, dan telt dat. Zoek je een rechtbank, dan niet.</p>
 <p>En verder is het verschil klein geworden. Kaartmateriaal, routes en reistijden zijn ruim voldoende voor dagelijks gebruik, en op de Mac en de iPhone werkt alles naadloos samen. Mijn eigen apps Afstanden en RitLog draaien op dezelfde kaarttechnologie van Apple. Dat is geen toeval.</p>
-<p>De beste route naar een cliënt is er een die niemand anders hoeft te kennen.</p>`
+<p>Het beroepsgeheim houdt niet op bij het dossier. Het strekt zich uit over alles wat we doen – ook over onze reisbewegingen.</p>`
   },
 
   {

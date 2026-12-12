@@ -501,11 +501,13 @@ var POSTS = [
     icon: "/blog/icons/maps.png",
     title: "Why I use Apple Maps",
     body: `<p>Looking up an address, or the travel time to a hearing: I once reached for Google Maps automatically. Not anymore. My default is <a href="https://www.apple.com/maps/">Apple Maps</a>.</p>
-<p>The main reason is privacy.</p>
+<p>I have two reasons for that: privacy and the better interface.</p>
+<p>Privacy first.</p>
 <p>When you look up a route, you reveal where you are going. For a lawyer, that can be a client, a prison or an opposing party. Apple does not link those searches to your account, but to random codes that keep changing. The precise location you searched from is <a href="https://www.apple.com/privacy/features/">replaced by a less exact one within 24 hours</a>. So Apple has no profile of where you have been and what you searched for. For anyone who handles confidential matters professionally, that is how it should be.</p>
+<p>Then the interface. In Apple Maps it is simply better. For something you use every day, that is no minor detail.</p>
 <p>Google Maps is still better at extensive business information and reviews. If you are looking for a restaurant, that counts. If you are looking for a courthouse, it does not.</p>
 <p>Beyond that, the difference has become small. Maps, routes and travel times are more than good enough for daily use, and everything works together seamlessly on the Mac and the iPhone. My own apps Afstanden and RitLog run on the same Apple mapping technology. That is no coincidence.</p>
-<p>The best route to a client is one that nobody else needs to know.</p>`
+<p>Professional confidentiality does not end with the case file. It extends to everything we do – including where we travel.</p>`
   },
 
   {
