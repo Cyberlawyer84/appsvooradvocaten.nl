@@ -1,0 +1,74 @@
+/* ---------- Kaart met toneeltje ---------- */
+.app-card{overflow:hidden}
+/* Bewegende app-kaarten op de homepage (NL en EN) */
+.tn{position:relative;margin:-2rem -2rem 1.4rem;height:165px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--brd)}
+.tn-vd{background:#e6efe9}.tn-af{background:#f4ead8}.tn-qr{background:#e9ecef}.tn-rl{background:#eee8f2}.tn-mv{background:#efe9de}
+.kop{display:flex;align-items:center;gap:.75rem;margin-bottom:.6rem}
+.kop .app-ico{width:40px;height:40px;border-radius:10px;margin:0}
+.kop h3{margin:0}
+.app-card:not(.speelt) .tn *,.app-card:not(.speelt) .tn *::after{animation-play-state:paused!important}
+
+/* ---------- Verhinderdata: agenda -> gebundelde data ---------- */
+.kal{background:#fff;border-radius:10px;box-shadow:0 4px 14px rgba(42,38,32,.08);padding:9px 10px 8px;width:150px}
+.kal-k{font-size:.62rem;font-weight:600;color:var(--t2);margin-bottom:5px;display:flex;justify-content:space-between}
+.kal-r{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.kal-r i{height:13px;border-radius:3px;background:#f1ece2}
+.kal-r i.l{background:none}
+.kal-r i.b{animation:vdVak 8s infinite;animation-delay:var(--d)}
+@keyframes vdVak{0%,4%{background:#f1ece2;transform:none}9%{background:var(--acc);transform:scale(1.25)}13%,84%{background:var(--acc);transform:none}92%,100%{background:#f1ece2}}
+.vd-uit{position:absolute;bottom:9px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.66rem;font-weight:600;color:var(--acc);background:#fff;border:1px solid var(--acc-g);border-radius:20px;padding:.15rem .6rem;animation:vdUit 8s infinite;opacity:0}
+@keyframes vdUit{0%,40%{opacity:0;transform:translate(-50%,6px)}47%,88%{opacity:1;transform:translate(-50%,0)}95%,100%{opacity:0}}
+.tn-vd .kal{transform:translateY(-16px)}
+
+/* ---------- Afstanden: zoeken -> route -> kilometers ---------- */
+.af{position:relative;width:220px;height:120px}
+.af-zoek{position:absolute;top:0;left:20px;right:20px;height:24px;background:#fff;border-radius:7px;box-shadow:0 3px 10px rgba(42,38,32,.08);display:flex;align-items:center;padding:0 8px;gap:5px;font-size:.66rem;color:var(--t1)}
+.af-zoek svg{width:10px;height:10px;flex:none;color:var(--t3)}
+.af-typ{display:inline-block;overflow:hidden;white-space:nowrap;max-width:0;animation:afTyp 8s infinite steps(9,end)}
+@keyframes afTyp{0%,4%{max-width:0}24%,92%{max-width:var(--n,9ch)}97%,100%{max-width:0}}
+.af svg.rt{position:absolute;left:0;top:30px}
+.af-lijn{stroke-dasharray:190;stroke-dashoffset:190;animation:afLijn 8s infinite}
+@keyframes afLijn{0%,28%{stroke-dashoffset:190}52%,92%{stroke-dashoffset:0}97%,100%{stroke-dashoffset:190}}
+.af-doel{animation:afDoel 8s infinite;transform-origin:184px 26px;transform-box:view-box}
+@keyframes afDoel{0%,50%{transform:scale(0)}56%{transform:scale(1.3)}60%,92%{transform:none}97%,100%{transform:scale(0)}}
+.af-km{position:absolute;right:6px;bottom:2px;font-size:.7rem;font-weight:700;color:#fff;background:var(--amber);border-radius:20px;padding:.12rem .55rem;animation:afKm 8s infinite;opacity:0}
+@keyframes afKm{0%,58%{opacity:0;transform:translateY(5px)}64%,92%{opacity:1;transform:none}97%,100%{opacity:0}}
+
+/* ---------- QRfactuur: factuur lezen -> betaal-QR ---------- */
+.qr{display:flex;align-items:center;gap:14px}
+.doc{position:relative;width:64px;height:84px;background:#fff;border-radius:5px;box-shadow:0 4px 14px rgba(42,38,32,.08);padding:9px 8px;display:flex;flex-direction:column;gap:5px;overflow:hidden}
+.doc i{height:4px;border-radius:2px;background:#e4ded2}.doc i:nth-child(2){width:70%}.doc i:nth-child(4){width:55%}
+.doc i.g{background:#cfd8e0}
+.doc .scan{position:absolute;left:0;right:0;height:14px;top:-14px;background:linear-gradient(180deg,transparent,rgba(47,107,79,.25),transparent);animation:qrScan 8s infinite}
+@keyframes qrScan{0%,3%{top:-14px}30%{top:84px}100%{top:84px}}
+.pijl{color:var(--t3);font-size:1rem;animation:qrPijl 8s infinite}
+@keyframes qrPijl{0%,28%{opacity:.25}34%,90%{opacity:1}100%{opacity:.25}}
+.qrc{display:grid;grid-template-columns:repeat(11,7px);gap:1px;background:#fff;padding:6px;border-radius:6px;box-shadow:0 4px 14px rgba(42,38,32,.08)}
+.qrc i{width:7px;height:7px}
+.qrc i.z{background:var(--t1);animation:qrPix 8s infinite;animation-delay:var(--d);opacity:0}
+@keyframes qrPix{0%,30%{opacity:0;transform:scale(.3)}36%,90%{opacity:1;transform:none}96%,100%{opacity:0}}
+
+/* ---------- RitLog: rit rijden -> kilometers tellen ---------- */
+@property --km{syntax:'<integer>';inherits:false;initial-value:0}
+.rl{position:relative;width:220px;height:120px}
+.rl svg{position:absolute;inset:0}
+.rl-auto{position:absolute;left:0;top:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--acc);border:3px solid #fff;box-shadow:0 2px 8px rgba(42,38,32,.25);offset-path:path('M18,96 C60,96 62,40 104,46 S160,92 202,26');offset-rotate:0deg;offset-anchor:center;animation:rlRit 8s infinite ease-in-out;margin:0}
+@keyframes rlRit{0%,6%{offset-distance:0%}66%,92%{offset-distance:100%}100%{offset-distance:0%}}
+.rl-spoor{stroke-dasharray:240;stroke-dashoffset:240;animation:rlSpoor 8s infinite ease-in-out}
+@keyframes rlSpoor{0%,6%{stroke-dashoffset:240}66%,92%{stroke-dashoffset:0}100%{stroke-dashoffset:240}}
+.rl-teller{position:absolute;left:8px;top:6px;background:#fff;border-radius:8px;box-shadow:0 3px 10px rgba(42,38,32,.08);padding:.2rem .55rem;font-size:.7rem;font-weight:700;color:var(--t1);font-variant-numeric:tabular-nums;animation:rlKm 8s infinite ease-in-out;counter-reset:km var(--km)}
+.rl-teller::after{content:counter(km) " km"}
+@keyframes rlKm{0%,6%{--km:0}66%,92%{--km:27}100%{--km:0}}
+
+/* ---------- Meer volgt ---------- */
+.mv i{display:inline-block;width:10px;height:10px;margin:0 4px;border-radius:50%;background:var(--brd-g);animation:mvStip 1.6s infinite;animation-delay:var(--d)}
+@keyframes mvStip{0%,60%,100%{opacity:.4;transform:none}30%{opacity:1;transform:translateY(-4px)}}
+
+/* ---------- Wie 'Beperk beweging' aan heeft: eindbeeld, geen beweging ---------- */
+@media (prefers-reduced-motion:reduce){
+  .tn *,.tn *::after{animation:none!important}
+  .kal-r i.b{background:var(--acc)} .vd-uit{opacity:1}
+  .af-typ{max-width:var(--n,9ch)} .af-lijn{stroke-dashoffset:0} .af-km{opacity:1}
+  .doc .scan{display:none} .qrc i.z{opacity:1}
+  .rl-auto{offset-distance:100%} .rl-spoor{stroke-dashoffset:0} .rl-teller{--km:27}
+}

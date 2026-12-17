@@ -26,6 +26,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/style.css?v=7">
+  <link rel="stylesheet" href="/kaarten.css?v=1">
 </head>
 <body>
 
@@ -53,8 +54,11 @@
   <div class="apps" style="margin-top:1rem">
 
     <a class="app-card" href="/en/verhinderdata/">
-      <img class="app-ico" src="/verhinderdata/icon.png" alt="Verhinderdata">
-      <h3>Verhinderdata</h3>
+      <div class="tn tn-vd" aria-hidden="true">
+        <div class="kal"><div class="kal-k"><span>March</span><span>calendar</span></div><div class="kal-r" id="kal"></div></div>
+        <span class="vd-uit">March 3–5, 12 and 18–20</span>
+      </div>
+      <div class="kop"><img class="app-ico" src="/verhinderdata/icon.png" alt=""><h3>Verhinderdata</h3></div>
       <span style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:0.8rem">
         <span class="store-pill" style="margin-bottom:0"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.04c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.88 2.65 3.22 2.6 1.29-.05 1.78-.83 3.34-.83 1.56 0 2 .83 3.37.81 1.39-.03 2.27-1.27 3.12-2.53.98-1.45 1.39-2.85 1.41-2.92-.03-.01-2.7-1.04-2.73-4.13zM14.6 4.59c.71-.86 1.19-2.06 1.06-3.25-1.02.04-2.26.68-2.99 1.54-.66.76-1.23 1.97-1.08 3.14 1.14.09 2.3-.58 3.01-1.43z"/></svg>Mac App Store</span>
         <span class="store-pill" style="margin-bottom:0"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.04c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.88 2.65 3.22 2.6 1.29-.05 1.78-.83 3.34-.83 1.56 0 2 .83 3.37.81 1.39-.03 2.27-1.27 3.12-2.53.98-1.45 1.39-2.85 1.41-2.92-.03-.01-2.7-1.04-2.73-4.13zM14.6 4.59c.71-.86 1.19-2.06 1.06-3.25-1.02.04-2.26.68-2.99 1.54-.66.76-1.23 1.97-1.08 3.14 1.14.09 2.3-.58 3.01-1.43z"/></svg>App Store · iPhone</span>
@@ -64,32 +68,53 @@
     </a>
 
     <a class="app-card" href="/en/afstanden/">
-      <img class="app-ico" src="/afstanden/icon.png" alt="Afstanden">
-      <h3>Afstanden</h3>
+      <div class="tn tn-af" aria-hidden="true"><div class="af">
+        <div class="af-zoek"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><span class="af-typ" style="--n:5ch">Court</span></div>
+        <svg class="rt" width="220" height="90" viewBox="0 0 220 90">
+          <path d="M30,70 C80,70 90,30 184,26" fill="none" stroke="#e5d7bd" stroke-width="5" stroke-linecap="round"/>
+          <path class="af-lijn" d="M30,70 C80,70 90,30 184,26" fill="none" stroke="#e0982f" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="30" cy="70" r="7" fill="#2a2620"/><circle cx="30" cy="70" r="3" fill="#fff"/>
+          <g class="af-doel"><circle cx="184" cy="26" r="8" fill="#c0573b"/><circle cx="184" cy="26" r="3" fill="#fff"/></g>
+        </svg>
+        <span class="af-km">34 km</span>
+      </div></div>
+      <div class="kop"><img class="app-ico" src="/afstanden/icon.png" alt=""><h3>Afstanden</h3></div>
       <span class="store-pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.04c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.88 2.65 3.22 2.6 1.29-.05 1.78-.83 3.34-.83 1.56 0 2 .83 3.37.81 1.39-.03 2.27-1.27 3.12-2.53.98-1.45 1.39-2.85 1.41-2.92-.03-.01-2.7-1.04-2.73-4.13zM14.6 4.59c.71-.86 1.19-2.06 1.06-3.25-1.02.04-2.26.68-2.99 1.54-.66.76-1.23 1.97-1.08 3.14 1.14.09 2.3-.58 3.01-1.43z"/></svg>Mac App Store</span>
       <p>For criminal defence lawyers: instantly find the postcode and kilometre distance of locations for your fee claims to the Legal Aid Board (Raad voor Rechtsbijstand). A menu bar app for macOS.</p>
       <span class="app-meta">View app →</span>
     </a>
 
     <a class="app-card" href="/en/qrfactuur/">
-      <img class="app-ico" src="/qrfactuur/icon.png" alt="QRfactuur">
-      <h3>QRfactuur</h3>
+      <div class="tn tn-qr" aria-hidden="true"><div class="qr">
+        <div class="doc"><i></i><i></i><i></i><i></i><i class="g"></i><i class="g"></i><i></i><span class="scan"></span></div>
+        <span class="pijl">→</span>
+        <div class="qrc" id="qrc"></div>
+      </div></div>
+      <div class="kop"><img class="app-ico" src="/qrfactuur/icon.png" alt=""><h3>QRfactuur</h3></div>
       <span class="store-pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.04c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.88 2.65 3.22 2.6 1.29-.05 1.78-.83 3.34-.83 1.56 0 2 .83 3.37.81 1.39-.03 2.27-1.27 3.12-2.53.98-1.45 1.39-2.85 1.41-2.92-.03-.01-2.7-1.04-2.73-4.13zM14.6 4.59c.71-.86 1.19-2.06 1.06-3.25-1.02.04-2.26.68-2.99 1.54-.66.76-1.23 1.97-1.08 3.14 1.14.09 2.3-.58 3.01-1.43z"/></svg>Mac App Store</span>
       <p>Reads the payment details from an invoice PDF and turns them into a scannable payment QR — or add a payment QR to your own invoice. Fully local on your Mac.</p>
       <span class="app-meta">View app →</span>
     </a>
 
     <a class="app-card" href="https://ritlog.com/en/">
-      <img class="app-ico" src="/ritlog-icon.png" alt="RitLog">
-      <h3>RitLog</h3>
+      <div class="tn tn-rl" aria-hidden="true"><div class="rl">
+        <svg width="220" height="120" viewBox="0 0 220 120">
+          <path d="M18,96 C60,96 62,40 104,46 S160,92 202,26" fill="none" stroke="#ddd3e6" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 9"/>
+          <path class="rl-spoor" d="M18,96 C60,96 62,40 104,46 S160,92 202,26" fill="none" stroke="#2f6b4f" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="202" cy="26" r="5" fill="none" stroke="#2f6b4f" stroke-width="2"/>
+        </svg>
+        <span class="rl-auto"></span>
+        <span class="rl-teller"></span>
+      </div></div>
+      <div class="kop"><img class="app-ico" src="/ritlog-icon.png" alt=""><h3>RitLog</h3></div>
       <span class="store-pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.04c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.12.94-3.93.94-.81 0-2.06-.92-3.39-.89-1.74.03-3.35 1.01-4.25 2.57-1.81 3.14-.46 7.79 1.3 10.34.86 1.25 1.88 2.65 3.22 2.6 1.29-.05 1.78-.83 3.34-.83 1.56 0 2 .83 3.37.81 1.39-.03 2.27-1.27 3.12-2.53.98-1.45 1.39-2.85 1.41-2.92-.03-.01-2.7-1.04-2.73-4.13zM14.6 4.59c.71-.86 1.19-2.06 1.06-3.25-1.02.04-2.26.68-2.99 1.54-.66.76-1.23 1.97-1.08 3.14 1.14.09 2.3-.58 3.01-1.43z"/></svg>App Store · iPhone</span>
       <p>Smart trip logging for entrepreneurs: automatic reminders, GPS distance calculation, expense tracking and tax-ready export. For iPhone.</p>
       <span class="app-meta">Go to ritlog.com →</span>
     </a>
 
     <div class="app-card soon">
-      <span class="app-ico ph" style="background:var(--brd)"></span>
-      <h3>More to come</h3>
+      <div class="tn tn-mv mv" aria-hidden="true"><i style="--d:0s"></i><i style="--d:.2s"></i><i style="--d:.4s"></i></div>
+      <div class="kop"><span class="app-ico ph" style="background:var(--brd)"></span><h3>More to come</h3></div>
       <p>New apps for legal practice are on the way. Keep an eye on this page.</p>
       <span class="tag">Soon</span>
     </div>
@@ -111,5 +136,6 @@
 </div></footer>
 
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ef8eed3faf3d45708bfdc234f0f8e7bd"}'></script><!-- End Cloudflare Web Analytics -->
+<script src="/kaarten.js?v=1"></script>
 </body>
 </html>
