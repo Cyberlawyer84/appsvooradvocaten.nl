@@ -2,7 +2,7 @@
    en werkt de sitemap bij. Opnieuw uitvoeren na elke wijziging in posts.js:
      node blog/maak-paginas.js                                                        */
 const fs=require('fs'),path=require('path'),vm=require('vm'),B=require('./blog.js');
-const R=path.join(__dirname,'..'),SITE='https://appsvooradvocaten.nl',VERSIE=3;
+const R=path.join(__dirname,'..'),SITE='https://appsvooradvocaten.nl',VERSIE=4;
 const lees=f=>{const c={};vm.createContext(c);vm.runInContext(fs.readFileSync(path.join(R,f),'utf8'),c);return c.POSTS};
 const P={nl:lees('blog/posts.js'),en:lees('en/blog/posts.js')};
 const X={

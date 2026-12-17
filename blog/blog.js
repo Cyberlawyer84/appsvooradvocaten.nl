@@ -12,6 +12,16 @@ var BLOG=(function(){
   var T={
     nl:{base:'/blog/',maand:'jan feb mrt apr mei jun jul aug sep okt nov dec'.split(' '),nieuw:'Nieuwste bericht',in:'Ingebouwd',alles:'Alles',een:' bericht',meer:' berichten',leeg:'Geen berichten gevonden. Probeer een ander woord of kies "Alles".',toon:'Toon meer berichten',of:'Mac en iPhone'},
     en:{base:'/en/blog/',maand:'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '),nieuw:'Latest post',in:'Built in',alles:'All',een:' post',meer:' posts',leeg:'No posts found. Try another word or choose "All".',toon:'Show more posts',of:'Mac and iPhone'}};
+  // Kleine iconen per onderwerp (in de kleur van het onderwerp); ze bewegen kort bij laden en bij hover.
+  var IC={
+    documenten:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 16h5"/><rect class="c-lak" x="8" y="11" width="8" height="2.4" fill="currentColor" stroke="none"/>',
+    bestanden:'<path d="M3 9h7l2 2h9v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><rect class="c-file" x="9" y="2" width="6" height="8" rx="1" fill="#fff"/>',
+    bediening:'<path d="M6 3l12 8-5 1.5L10 18z"/><circle class="c-klik" cx="6" cy="3" r="3" fill="currentColor" stroke="none"/>',
+    typen:'<rect x="2.5" y="5" width="19" height="14" rx="2.5"/><rect class="c-typ" x="6" y="11" width="10" height="2.2" rx="1" fill="currentColor" stroke="none"/><path class="c-cur" d="M18 9.5v5"/>',
+    privacy:'<rect x="5" y="11" width="14" height="10" rx="2"/><path class="c-beugel" d="M8 11V7a4 4 0 018 0v4"/>',
+    uren:'<circle cx="12" cy="12" r="9"/><path class="c-wijzer" d="M12 12V7"/><path d="M12 12h3"/>',
+    achtergrond:'<path class="c-lamp" d="M9 17h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/>'};
+  function ico(k){return '<svg class="bl-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+IC[k]+'</svg>'}
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
   function datum(d,l){var p=d.split('-');return +p[2]+' '+T[l].maand[p[1]-1]+' '+p[0]}
   function topic(p){return TOPICS[p.topic]?p.topic:'achtergrond'}
@@ -38,7 +48,7 @@ var BLOG=(function(){
       if(!los&&f.length){var p=f[0];rest=f.slice(1);
         kop='<a class="bl-uit" href="'+t.base+p.slug+'/" style="'+kleur(p)+'">'+vlak(p)+'<div class="bl-tx"><div class="bl-o">'+t.nieuw+' · '+naam(topic(p),l)+'</div><h2>'+esc(p.title)+'</h2><p>'+esc(p.intro||'')+'</p>'+labels(p,l)+'</div></a>'}
       $('bl-ond').innerHTML='<button type="button" data-t="" aria-pressed="'+!st.t+'">'+t.alles+' <span>'+basis.length+'</span></button>'+Object.keys(TOPICS).map(function(k){
-        return '<button type="button" data-t="'+k+'" style="--k:'+TOPICS[k][0]+'" aria-pressed="'+(st.t===k)+'"><i></i>'+naam(k,l)+' <span>'+basis.filter(function(p){return topic(p)===k}).length+'</span></button>'}).join('');
+        return '<button type="button" data-t="'+k+'" style="--k:'+TOPICS[k][0]+'" aria-pressed="'+(st.t===k)+'">'+ico(k)+''+naam(k,l)+' <span>'+basis.filter(function(p){return topic(p)===k}).length+'</span></button>'}).join('');
       document.querySelectorAll('.bl-seg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===st.p)});
       $('bl-tel').textContent=f.length+(f.length===1?t.een:t.meer);
       $('bl-res').innerHTML=f.length?kop+'<div class="bl-grid">'+rest.slice(0,st.n).map(function(p){return kaart(p,l)}).join('')+'</div>'+(rest.length>st.n?'<button type="button" class="bl-meer">'+t.toon+'</button>':''):'<p class="bl-leeg">'+t.leeg+'</p>';
@@ -54,6 +64,10 @@ var BLOG=(function(){
       else if(b.className==='bl-meer'){var oud=st.n;st.n+=STAP;teken();var k=document.querySelectorAll('.bl-k')[oud];if(k)k.focus({preventScroll:true})}
     });
     teken();
+    // Iconen één keer laten bewegen als de knoppen in beeld komen, daarna alleen bij hover
+    var ond=$('bl-ond');
+    if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();ond.classList.add('in');setTimeout(function(){ond.classList.remove('in')},1800)}},{threshold:.5});io.observe(ond)}
+    ond.addEventListener('mouseover',function(e){var b=e.target.closest('button');if(b&&!b.classList.contains('in')){b.classList.add('in');setTimeout(function(){b.classList.remove('in')},1500)}});
   }
 
   function bericht(){

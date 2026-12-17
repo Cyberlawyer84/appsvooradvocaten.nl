@@ -10,7 +10,18 @@
 .bl :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .bl-ond{display:flex;gap:.5rem;flex-wrap:wrap}
 .bl-ond button{display:flex;align-items:center;gap:.5rem;height:42px;padding:0 .95rem;border:1px solid var(--brd);border-radius:21px;background:var(--card);font-size:.92rem;font-weight:500}
-.bl-ond i{width:10px;height:10px;border-radius:50%;background:var(--k)}
+.bl-ond .bl-ic{width:18px;height:18px;color:var(--k);flex:none;overflow:visible}
+.bl-ond button[aria-pressed=true] .bl-ic{color:#fff}
+.bl-ic *{transform-box:fill-box}
+.c-lak,.c-typ{transform-origin:left}.c-file,.c-klik{opacity:0}.c-klik{transform-origin:center}
+.in .c-lak{animation:c-lak 1.2s both}@keyframes c-lak{0%,15%{transform:scaleX(0)}70%,100%{transform:none}}
+.in .c-file{animation:c-file 1s both}@keyframes c-file{0%{transform:translateY(-7px);opacity:0}30%{opacity:1}70%{transform:translateY(2px)}100%{transform:translateY(2px);opacity:0}}
+.in .c-klik{animation:c-klik 1s .2s both}@keyframes c-klik{0%{transform:scale(.3);opacity:.9}100%{transform:scale(2.2);opacity:0}}
+.in .c-typ{animation:c-typ 1.2s steps(5,end) both}@keyframes c-typ{from{transform:scaleX(0)}to{transform:none}}
+.in .c-cur{animation:c-cur .5s 3 both}@keyframes c-cur{0%,50%{opacity:1}51%,100%{opacity:0}}
+.in .c-beugel{animation:c-beugel .7s .2s both}@keyframes c-beugel{0%{transform:translateY(-4px)}60%{transform:translateY(.5px)}100%{transform:none}}
+.in .c-wijzer{transform-box:view-box;transform-origin:12px 12px;animation:c-rond 1.4s both}@keyframes c-rond{to{transform:rotate(360deg)}}
+.in .c-lamp{animation:c-lamp 1.4s both}@keyframes c-lamp{0%{fill:transparent}40%,100%{fill:color-mix(in srgb,currentColor 25%,transparent)}}
 .bl-ond span{color:var(--t2);font-size:.82rem;font-variant-numeric:tabular-nums}
 .bl-ond button[aria-pressed=true]{background:var(--t1);border-color:var(--t1);color:#fff}
 .bl-ond button[aria-pressed=true] span{color:#d9cfbf}
@@ -81,5 +92,5 @@ a.bl-o:hover{text-decoration:underline}
   .bl-rij output{margin-left:0;width:100%}
   .bl-art h1{font-size:1.65rem}.bl-art>.bl-vlak{height:150px}
 }
-@media(prefers-reduced-motion:reduce){.bl *{transition:none!important}.bl-k:hover,.bl-uit:hover,.bl-k:hover img,.bl-uit:hover img{transform:none!important}}
+@media(prefers-reduced-motion:reduce){.bl *{transition:none!important}.bl-k:hover,.bl-uit:hover,.bl-k:hover img,.bl-uit:hover img{transform:none!important}.bl-ic *{animation:none!important}}
 @media(max-width:768px){.bl{padding-top:2rem}}

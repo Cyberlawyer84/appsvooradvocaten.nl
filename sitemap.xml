@@ -216,6 +216,13 @@
   </url>
   <!-- blog:begin -->
   <url>
+    <loc>https://appsvooradvocaten.nl/blog/raycast/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/raycast/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/raycast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/raycast/"/>
+  </url>
+  <url>
     <loc>https://appsvooradvocaten.nl/blog/cryptomator-versleutelen/</loc>
     <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/cryptomator-versleutelen/"/>
@@ -389,6 +396,13 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/welkom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/welcome/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/welkom/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/raycast/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/raycast/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/raycast/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/raycast/"/>
   </url>
   <url>
     <loc>https://appsvooradvocaten.nl/en/blog/cryptomator-encryption/</loc>
