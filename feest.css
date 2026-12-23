@@ -2,11 +2,12 @@
 .hero.feest{position:relative;overflow:hidden}
 .hero.feest>.con{position:relative;z-index:2}
 /* Lichtsnoer langs de bovenkant */
-.snoer{position:absolute;left:0;right:0;top:4.6rem;height:70px;z-index:1;pointer-events:none}
-.snoer svg{width:100%;height:100%;display:block}
+.snoer{position:absolute;left:0;right:0;top:0;height:70px;z-index:1;pointer-events:none}
+.snoer svg{width:100%;height:100%;display:block;overflow:visible}
 .snoer .draad{fill:none;stroke:#8d7d63;stroke-width:1.4;opacity:.55}
-.snoer .lamp{animation:fonkel 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes fonkel{0%,100%{opacity:1;filter:drop-shadow(0 0 4px currentColor)}50%{opacity:.45;filter:none}}
+/* Rustig knipperen: elk lampje in zijn eigen tempo even fel aan en weer zacht */
+.snoer .lamp{animation:knipper 6s ease-in-out infinite}
+@keyframes knipper{0%,100%{opacity:.28;filter:none}30%,65%{opacity:1;filter:drop-shadow(0 0 6px currentColor) drop-shadow(0 0 12px currentColor)}}
 /* Sneeuw: weinig, langzaam en licht */
 .sneeuw{position:absolute;inset:0;z-index:1;pointer-events:none}
 .sneeuw i{position:absolute;top:-12px;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:.85;box-shadow:0 0 3px rgba(141,125,99,.35);animation:val var(--t) linear var(--d) infinite}
@@ -15,5 +16,5 @@
 .feestgroet{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.4rem;font-size:.9rem;font-weight:500;color:var(--acc);background:#fff;border:1px solid var(--brd);border-radius:20px;padding:.35rem .9rem;opacity:0;animation:groet .8s .4s ease-out forwards}
 .feestgroet svg{width:16px;height:16px}
 @keyframes groet{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-@media(max-width:768px){.snoer{top:0;height:46px}}
-@media (prefers-reduced-motion:reduce){.snoer .lamp,.feestgroet{animation:none;opacity:1}.sneeuw{display:none}}
+@media(max-width:768px){.snoer{height:46px}}
+@media (prefers-reduced-motion:reduce){.snoer .lamp,.feestgroet{animation:none!important;opacity:1}.sneeuw{display:none}}
