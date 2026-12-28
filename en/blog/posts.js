@@ -341,12 +341,12 @@ var POSTS = [
     topic: "bediening",
     platform: "Mac",
     builtin: true,
-    intro: "Your new Mac has arrived. Now what? My tips for getting to work quickly – settings first, then apps.",
+    intro: "Your new Mac has arrived. Now what? My tips for getting to work quickly.",
     type: "blog",
     icon: "/blog/icons/settings.png",
     title: "Your new Mac has arrived. Now what?",
-    body: `<p>Your new Mac has arrived. Now what? My tips for getting to work quickly – settings first, then apps.</p>
-<p>A new Mac is like a new office. Everything is there, everything works, but nothing is where you want it. Apple picks the default settings for everyone at once, and therefore for no one in particular.</p>
+    body: `<p>Your new Mac has arrived. Now what? My tips for getting to work quickly.</p>
+<p>The way your new Mac is set up by default may not be the way you like to work. It certainly is not for me. Right after unpacking it, I first set everything up the way I like it.</p>
 <p><strong>The settings</strong></p>
 <p><strong>Dark mode.</strong> Under "Appearance" I choose "Dark". A matter of taste, I know. But if you are finishing a brief late in the evening, you would rather not stare into a light box.</p>
 <p><strong>Trackpad and mouse speed.</strong> By default the pointer is too slow. Far too slow. Under "Trackpad" and under "Mouse" I push the tracking speed up considerably. The smallest change with the biggest effect: you notice it with every movement, all day long.</p>
