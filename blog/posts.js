@@ -347,7 +347,6 @@ var POSTS = [
     title: "Je nieuwe Mac is binnen. Wat nu?",
     body: `<p>Je hebt je nieuwe Mac binnen. Wat nu? Mijn tips om snel aan de slag te gaan – eerst de instellingen, dan de apps.</p>
 <p>Een nieuwe Mac is als een nieuw kantoor. Alles staat er, alles werkt, maar niets staat waar jij het wilt hebben. Apple kiest de standaardinstellingen voor iedereen tegelijk, en dus voor niemand in het bijzonder.</p>
-<p>Het eerste uur is daarom het belangrijkste uur.</p>
 <p><strong>De instellingen</strong></p>
 <p><strong>Donkere modus.</strong> Bij "Weergave" kies ik "Donker". Smaak, ik weet het. Maar wie 's avonds nog een processtuk afmaakt, kijkt liever niet in een lichtbak.</p>
 <p><strong>De snelheid van trackpad en muis.</strong> Standaard staat de aanwijzer te traag. Veel te traag. Bij "Trackpad" en bij "Muis" schuif ik de aanwijzersnelheid flink omhoog. Het kleinste verschil met het grootste effect: je merkt het bij elke beweging, de hele dag.</p>
