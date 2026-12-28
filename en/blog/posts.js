@@ -338,7 +338,7 @@ var POSTS = [
   {
     date: "2026-12-28",
     slug: "setting-up-a-new-mac",
-    topic: "bediening",
+    topic: "achtergrond",
     platform: "Mac",
     builtin: true,
     intro: "Your new Mac has arrived. Now what? My tips for getting to work quickly.",
