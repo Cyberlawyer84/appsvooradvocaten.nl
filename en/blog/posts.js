@@ -337,6 +337,45 @@ var POSTS = [
 
   {
     date: "2026-12-28",
+    slug: "setting-up-a-new-mac",
+    topic: "bediening",
+    platform: "Mac",
+    builtin: true,
+    intro: "Your new Mac has arrived. Now what? My tips for getting to work quickly – settings first, then apps.",
+    type: "blog",
+    icon: "/blog/icons/settings.png",
+    title: "Your new Mac has arrived. Now what?",
+    body: `<p>Your new Mac has arrived. Now what? My tips for getting to work quickly – settings first, then apps.</p>
+<p>A new Mac is like a new office. Everything is there, everything works, but nothing is where you want it. Apple picks the default settings for everyone at once, and therefore for no one in particular.</p>
+<p>That makes the first hour the most important hour.</p>
+<p><strong>The settings</strong></p>
+<p><strong>Dark mode.</strong> Under "Appearance" I choose "Dark". A matter of taste, I know. But if you are finishing a brief late in the evening, you would rather not stare into a light box.</p>
+<p><strong>Trackpad and mouse speed.</strong> By default the pointer is too slow. Far too slow. Under "Trackpad" and under "Mouse" I push the tracking speed up considerably. The smallest change with the biggest effect: you notice it with every movement, all day long.</p>
+<p><strong>Tap to click.</strong> Also under "Trackpad". A light tap instead of a click. Once you are used to it for a week, you no longer understand why it is not on by default.</p>
+<p><strong>Tap with two fingers.</strong> Under "Secondary click" I choose "Click or tap with two fingers". The right-click menu – "Copy", "Rename", "Open With" – is then under two fingertips.</p>
+<p><strong>Three-finger drag.</strong> Moving a window or dragging a file into a folder without holding the trackpad down: you simply glide over it with three fingers. It is so pleasant that it is surprising where Apple has hidden the setting. Not under "Trackpad", where you would look for it, but under "Accessibility" > "Pointer Control" > "Trackpad Options". Turn on "Use trackpad for dragging" and choose "Three Finger Drag".</p>
+<p><strong>Hot Corners.</strong> My favourite. Under "Desktop & Dock" > "Hot Corners" you give each corner of the screen a task. Move the pointer into the corner, and it happens.</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Top left: <strong>Mission Control</strong>. All open windows side by side.</li><li>Bottom left: <strong>Application Windows</strong>. Only the windows of the app you are in – handy with five Word documents open.</li><li>Bottom right: <strong>Desktop</strong>. Everything slides aside.</li><li>Top right: <strong>nothing</strong>.</li></ul>
+<p>That last one is no mistake. The top right of the menu bar holds the clock, Control Center and a row of buttons. Your pointer is there all the time. A hot corner in that spot will go off all the time when you do not want it to. It would drive me mad.</p>
+<p><strong>A calm Dock.</strong> Under "Desktop & Dock" I turn off "Show suggested and recent apps in Dock". Otherwise apps appear in the Dock that you did not put there yourself, and everything keeps shifting one place over. A Dock should be predictable.</p>
+<p><strong>Finder.</strong> The Finder is the Mac's filing cabinet. Four settings make it a lot clearer:</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Show file extensions.</strong> Under Finder > "Settings" > "Advanced" I turn on "Show all filename extensions". Then you see at once whether you are about to send a .pdf or a .docx. That difference matters.</li><li><strong>Path bar and status bar.</strong> In the "View" menu I choose "Show Path Bar" and "Show Status Bar". At the bottom of the window you then see which folder you are in, how many files it holds and how much space is left.</li><li><strong>New windows open in your own folder.</strong> Under "General" you choose what a new Finder window shows. Not "Recents", but the folder you work in – for me, the case files folder.</li><li><strong>Search the current folder.</strong> Under "Advanced" I set "When performing a search" to "Search the Current Folder". If you search within a case file, you want results from that case file, not from the whole Mac.</li></ul>
+<p><strong>Apps that start right away.</strong> Under "General" > "Login Items" I add my regular apps, so they are ready as soon as the Mac starts.</p>
+<p>While you are there, check what is already on that list. Apps that add themselves without asking do not belong there – remove them. But the apps you open first every morning anyway, the Mac may as well open for you. That is not a delay. That is the point.</p>
+<p><strong>Touch ID and Apple Pay.</strong> Under "Touch ID & Password" I register my fingerprint. Unlocking, filling in passwords, approving installations: a finger on the key. Under "Wallet & Apple Pay" I add all my cards. Paying in the browser then works the same way.</p>
+<p><strong>Passwords.</strong> This one matters most, and it is used least. Many people still use the same password everywhere, or keep a list in a note. There is no need for that any more. Apple has its own app for it, Passwords, and it is already on your Mac. It creates strong passwords, remembers them, fills them in with your fingerprint and also stores passkeys and two-factor verification codes. Under your Apple Account, in "iCloud", turn on "Passwords" as well, and they are on your iPhone and iPad too, encrypted. Free, built in and secure.</p>
+<p>There is no excuse left.</p>
+<p><strong>The apps</strong></p>
+<p>Then I immediately install this lineup:</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Proton Mail, Proton Drive and Proton VPN.</strong> Email, storage and a secure connection, from a Swiss company that encrypts your data and earns its money from subscriptions – not from your data. For a lawyer, that is no luxury.</li><li><strong>Signal and WhatsApp.</strong> Signal where possible. WhatsApp because clients simply use it.</li><li><strong><a href="/en/blog/atext-standard-text/">aText</a>.</strong> Standard texts with a few letters.</li><li><strong><a href="/en/blog/folder-quick-look/">Folder Quick Look</a> and <a href="/en/blog/folder-peek/">Folder Peek</a>.</strong> Look inside a folder without opening it, and folders as a menu in the menu bar.</li><li><strong><a href="/en/blog/new-file-menu/">New File Menu</a>.</strong> A new, empty document from the right-click menu. Windows has been able to do that for thirty years.</li><li><strong><a href="/en/blog/tasktab-to-do-list/">TaskTab</a>.</strong> My to-do list, always within reach.</li><li><strong><a href="/en/blog/ice-menu-bar/">Ice</a>.</strong> A tidy menu bar. Only the icons you really need stay visible.</li><li><strong>My own apps:</strong> <a href="/en/verhinderdata/">Verhinderdata</a>, <a href="/en/afstanden/">Afstanden</a> and <a href="/en/qrfactuur/">QRfactuur</a>. I made them because I needed them myself. That is still the best reason to make an app.</li></ul>
+<p><strong>A few more things</strong></p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Update first.</strong> A new Mac rarely ships with the latest version of macOS. "General" > "Software Update".</li><li><strong>Find My Mac and FileVault.</strong> Lost then does not mean gone: you can locate the Mac or erase it remotely. And without your password the drive is unreadable.</li><li><strong>A backup.</strong> Time Machine and an external drive. The first run takes a long time. After that you will not notice it, until the day you need it.</li></ul>
+<p>An hour of work, maybe two. After that it is no longer a new Mac.</p>
+<p>It is your Mac.</p>`
+  },
+
+  {
+    date: "2026-12-28",
     slug: "maccy-clipboard-history",
     topic: "typen",
     platform: "Mac",

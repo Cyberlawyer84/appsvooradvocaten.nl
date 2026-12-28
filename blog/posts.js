@@ -337,6 +337,45 @@ var POSTS = [
 
   {
     date: "2026-12-28",
+    slug: "nieuwe-mac-instellen",
+    topic: "bediening",
+    platform: "Mac",
+    builtin: true,
+    intro: "Je hebt je nieuwe Mac binnen. Wat nu? Mijn tips om snel aan de slag te gaan – eerst de instellingen, dan de apps.",
+    type: "blog",
+    icon: "icons/settings.png",
+    title: "Je nieuwe Mac is binnen. Wat nu?",
+    body: `<p>Je hebt je nieuwe Mac binnen. Wat nu? Mijn tips om snel aan de slag te gaan – eerst de instellingen, dan de apps.</p>
+<p>Een nieuwe Mac is als een nieuw kantoor. Alles staat er, alles werkt, maar niets staat waar jij het wilt hebben. Apple kiest de standaardinstellingen voor iedereen tegelijk, en dus voor niemand in het bijzonder.</p>
+<p>Het eerste uur is daarom het belangrijkste uur.</p>
+<p><strong>De instellingen</strong></p>
+<p><strong>Donkere modus.</strong> Bij "Weergave" kies ik "Donker". Smaak, ik weet het. Maar wie 's avonds nog een processtuk afmaakt, kijkt liever niet in een lichtbak.</p>
+<p><strong>De snelheid van trackpad en muis.</strong> Standaard staat de aanwijzer te traag. Veel te traag. Bij "Trackpad" en bij "Muis" schuif ik de aanwijzersnelheid flink omhoog. Het kleinste verschil met het grootste effect: je merkt het bij elke beweging, de hele dag.</p>
+<p><strong>Tikken om te klikken.</strong> Ook bij "Trackpad". Een lichte tik in plaats van een klik. Wie het een week gewend is, begrijpt niet meer waarom het niet standaard aanstaat.</p>
+<p><strong>Tikken met twee vingers.</strong> Bij "Secundaire klik" kies ik "Klik of tik met twee vingers". Het rechtermuismenu – "Kopieer", "Wijzig naam", "Open met" – zit dan onder twee vingertoppen.</p>
+<p><strong>Slepen met drie vingers.</strong> Een venster verschuiven of een bestand naar een map slepen, zonder het trackpad ingedrukt te houden: je glijdt er met drie vingers overheen. Dat is zo prettig dat het verbaast waar Apple de instelling heeft verstopt. Niet bij "Trackpad", waar je hem zoekt, maar bij "Toegankelijkheid" > "Aanwijzerbediening" > "Trackpadopties". Zet "Gebruik trackpad om te slepen" aan en kies "Slepen met drie vingers".</p>
+<p><strong>Actieve hoeken.</strong> Mijn favoriet. Bij "Bureaublad en Dock" > "Actieve hoeken" geef je elke schermhoek een taak. Aanwijzer de hoek in, en het gebeurt.</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Linksboven: <strong>Mission Control</strong>. Alle open vensters naast elkaar.</li><li>Linksonder: <strong>Programmavensters</strong>. Alleen de vensters van de app waarin je zit – handig met vijf Word-documenten open.</li><li>Rechtsonder: <strong>Bureaublad</strong>. Alles schuift opzij.</li><li>Rechtsboven: <strong>niets</strong>.</li></ul>
+<p>Die laatste is geen vergissing. Rechtsboven in de menubalk zitten de klok, het bedieningspaneel en een rij knoppen. Daar ben je voortdurend met de aanwijzer. Een actieve hoek op die plek gaat dus voortdurend af wanneer je dat niet wilt. Ik zou er gek van worden.</p>
+<p><strong>Een rustig Dock.</strong> Bij "Bureaublad en Dock" zet ik "Toon voorgestelde en recente apps in Dock" uit. Anders verschijnen er apps in het Dock die je er niet zelf in hebt gezet, en schuift alles steeds een plekje op. Een Dock hoort voorspelbaar te zijn.</p>
+<p><strong>Finder.</strong> De Finder is de archiefkast van de Mac. Vier instellingen maken hem een stuk overzichtelijker:</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Bestandsextensies tonen.</strong> Bij Finder > "Instellingen" > "Geavanceerd" zet ik "Toon alle bestandsextensies" aan. Dan zie je meteen of je een .pdf of een .docx gaat versturen. Dat verschil doet ertoe.</li><li><strong>Padbalk en statusbalk.</strong> In het menu "Weergave" kies ik "Toon padbalk" en "Toon statusbalk". Onderin het venster zie je dan in welke map je zit, hoeveel bestanden erin staan en hoeveel ruimte er nog vrij is.</li><li><strong>Nieuwe vensters openen in je eigen map.</strong> Bij "Algemeen" kies je wat een nieuw Finder-venster laat zien. Niet "Recent", maar de map waarin je werkt – bij mij de dossiermap.</li><li><strong>Zoeken in de huidige map.</strong> Bij "Geavanceerd" zet ik "Bij uitvoeren van een zoekopdracht" op "Zoek in huidige map". Zoek je in een dossier, dan wil je resultaten uit dat dossier, niet van de hele Mac.</li></ul>
+<p><strong>Apps die meteen opstarten.</strong> Bij "Algemeen" > "Inlogonderdelen" zet ik mijn vaste apps, zodat ze klaarstaan zodra de Mac aangaat.</p>
+<p>Kijk dan ook meteen wat er al in die lijst staat. Apps die zichzelf ongevraagd toevoegen, horen er niet in – weg ermee. Maar de apps die je toch elke ochtend als eerste opent, kan de Mac net zo goed zelf openen. Dat is geen vertraging. Dat is de bedoeling.</p>
+<p><strong>Touch ID en Apple Pay.</strong> Bij "Touch ID en wachtwoord" registreer ik mijn vingerafdruk. Ontgrendelen, wachtwoorden invullen, installaties goedkeuren: een vinger op de knop. Bij "Wallet en Apple Pay" voeg ik al mijn rekeningen toe. Betalen in de browser gaat dan op dezelfde manier.</p>
+<p><strong>Wachtwoorden.</strong> Deze is het belangrijkst, en hij wordt het minst gebruikt. Nog altijd hebben veel mensen overal hetzelfde wachtwoord, of een lijstje in een notitie. Dat hoeft niet meer. Apple heeft er een eigen app voor, Wachtwoorden, en die staat al op je Mac. Hij bedenkt sterke wachtwoorden, onthoudt ze, vult ze in met je vingerafdruk en bewaart ook passkeys en de codes voor tweestapsverificatie. Zet bij je Apple-account onder "iCloud" ook "Wachtwoorden" aan, dan staan ze versleuteld op je iPhone en iPad. Gratis, ingebouwd en veilig.</p>
+<p>Er is geen excuus meer.</p>
+<p><strong>De apps</strong></p>
+<p>Daarna installeer ik direct deze rij:</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Proton Mail, Proton Drive en Proton VPN.</strong> E-mail, opslag en een beveiligde verbinding, van een Zwitsers bedrijf dat je gegevens versleutelt en zijn geld verdient met abonnementen – niet met jouw gegevens. Voor een advocaat is dat geen luxe.</li><li><strong>Signal en WhatsApp.</strong> Signal waar het kan. WhatsApp omdat cliënten het nu eenmaal gebruiken.</li><li><strong><a href="/blog/atext-standaardteksten/">aText</a>.</strong> Standaardteksten met een paar letters.</li><li><strong><a href="/blog/folder-quick-look/">Folder Quick Look</a> en <a href="/blog/folder-peek/">Folder Peek</a>.</strong> In een map kijken zonder hem te openen, en mappen als menu in de menubalk.</li><li><strong><a href="/blog/new-file-menu/">New File Menu</a>.</strong> Een nieuw, leeg document via het rechtermuismenu. Windows kan dat al dertig jaar.</li><li><strong><a href="/blog/tasktab-takenlijst/">TaskTab</a>.</strong> Mijn takenlijst, altijd binnen handbereik.</li><li><strong><a href="/blog/ice-menubalk/">Ice</a>.</strong> Een opgeruimde menubalk. Alleen de pictogrammen die je echt nodig hebt, blijven zichtbaar.</li><li><strong>Mijn eigen apps:</strong> <a href="/verhinderdata/">Verhinderdata</a>, <a href="/afstanden/">Afstanden</a> en <a href="/qrfactuur/">QRfactuur</a>. Ik maakte ze omdat ik ze zelf nodig had. Dat is nog steeds de beste reden om een app te maken.</li></ul>
+<p><strong>Nog een paar dingen</strong></p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Eerst bijwerken.</strong> Een nieuwe Mac heeft zelden de nieuwste versie van macOS. "Algemeen" > "Software-update".</li><li><strong>Zoek mijn Mac en FileVault.</strong> Kwijt is dan niet meteen weg: je kunt de Mac terugvinden of op afstand wissen. En zonder je wachtwoord is de schijf onleesbaar.</li><li><strong>Een back-up.</strong> Time Machine en een externe schijf. De eerste keer duurt lang. Daarna merk je er niets meer van, tot de dag dat je hem nodig hebt.</li></ul>
+<p>Een uur werk, misschien twee. Daarna is het geen nieuwe Mac meer.</p>
+<p>Het is jouw Mac.</p>`
+  },
+
+  {
+    date: "2026-12-28",
     slug: "maccy-klembordgeschiedenis",
     topic: "typen",
     platform: "Mac",
