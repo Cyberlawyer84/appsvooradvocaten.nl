@@ -184,6 +184,13 @@
   </url>
   <!-- blog:begin -->
   <url>
+    <loc>https://appsvooradvocaten.nl/blog/een-goed-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/een-goed-2027/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/a-good-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/een-goed-2027/"/>
+  </url>
+  <url>
     <loc>https://appsvooradvocaten.nl/blog/nieuwe-mac-instellen/</loc>
     <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/nieuwe-mac-instellen/"/>
@@ -385,6 +392,13 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/welkom/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/welcome/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/welkom/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/a-good-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/een-goed-2027/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/a-good-2027/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/een-goed-2027/"/>
   </url>
   <url>
     <loc>https://appsvooradvocaten.nl/en/blog/setting-up-a-new-mac/</loc>

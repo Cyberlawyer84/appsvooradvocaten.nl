@@ -336,6 +336,20 @@ var POSTS = [
   },
 
   {
+    date: "2027-01-01",
+    slug: "a-good-2027",
+    topic: "achtergrond",
+    intro: "Half a year ago I started this site. A look back, and best wishes for 2027.",
+    type: "blog",
+    title: "A good 2027",
+    body: `<p>Half a year ago I started this site. The idea was simple: I make apps that I need in my own practice, and I share them with colleagues. On top of that, I write a weekly tip about apps that make the work lighter.</p>
+<p>There are now four apps: <a href="/en/verhinderdata/">Verhinderdata</a>, <a href="/en/afstanden/">Afstanden</a>, <a href="/en/qrfactuur/">QRfactuur</a> and <a href="https://ritlog.com/en/">RitLog</a>. And 29 posts have appeared, from standard texts with <a href="/en/blog/atext-standard-text/">aText</a> to <a href="/en/blog/swish-arrange-windows/">arranging windows</a> and <a href="/en/blog/setting-up-a-new-mac/">setting up a new Mac</a>.</p>
+<p>Almost all of those tips come from the same insight. A lawyer's work consists largely of small actions that keep coming back. Every action you no longer have to do yourself is time for your client.</p>
+<p>That remains the starting point in 2027. The tips continue, every Monday.</p>
+<p>Thanks to everyone who tried an app or passed on a tip. I wish you a good and healthy 2027.</p>`
+  },
+
+  {
     date: "2026-12-28",
     slug: "setting-up-a-new-mac",
     topic: "achtergrond",
