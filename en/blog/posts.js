@@ -336,6 +336,115 @@ var POSTS = [
   },
 
   {
+    date: "2027-01-02",
+    slug: "software-for-lawyers",
+    topic: "achtergrond",
+    platform: "beide",
+    intro: "Search for software for lawyers and you mostly find large practice management suites. They are needed, but they are only part of the story.",
+    type: "blog",
+    title: "What software does a lawyer need?",
+    body: `<p>Search for software for lawyers and you mostly find large practice management suites. They are needed, but they are only part of the story. A lawyer's work consists of hundreds of small actions every week, and a suite often doesn't help with those.</p>
+<p>I split it into two layers.</p>
+<p><strong>The foundation: a practice management system</strong></p>
+<p>Case files, time tracking, billing, your contacts. You want those in one system, especially if your office works in it together. When choosing one, pay attention to two things in particular:</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Does it work on your phone?</strong> Not just "there is an app", but: can you open a case file, read a document and log your hours on the go? Unfortunately, many of the mobile apps of widely used software suites are not exactly outstanding.</li><li><strong>Does it fit your area of law?</strong> A suite for the whole legal profession is not the same as a suite for your practice. Ask about the things you do every day.</li></ul>
+<p><strong>The layer on top: small tools</strong></p>
+<p>This is where you save the most time, and it costs little or nothing.</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Standard texts.</strong> Type a few letters and a whole paragraph appears. You can do this with <a href="/en/blog/text-replacement-macos/">Text Replacement</a>, which is already on your Mac, or with an app such as <a href="/en/blog/atext-standard-text/">aText</a>.</li><li><strong>PDFs.</strong> Combining, redacting, protecting with a password. Your Mac can already do much of this itself: <a href="/en/blog/combine-pdfs/">combining PDFs</a>, <a href="/en/blog/redact-a-pdf/">truly redacting</a>, <a href="/en/blog/password-protect-a-pdf/">a PDF with a password</a>. For more, there is <a href="/en/blog/pdf-expert/">PDF Expert</a>, among others.</li><li><strong>Time tracking.</strong> Hours you don't write down right away are lost. Take a look at <a href="/en/blog/timing-billable-hours/">Timing</a>: it keeps track of what you work on, so you don't have to reconstruct anything afterwards.</li><li><strong>Security.</strong> You can encrypt confidential documents in the cloud with apps such as <a href="/en/blog/cryptomator-encryption/">Cryptomator</a>. Store your passwords in the Passwords app, which is already on your Mac and iPhone.</li><li><strong>On the go.</strong> You can scan a document with your iPhone, <a href="/en/blog/scan-documents-iphone/">without an extra app</a>. And with a <a href="/en/blog/focus/">focus for court hearings</a> your phone goes silent by itself.</li></ul>
+<p><strong>And a few I built myself</strong></p>
+<p>Because I couldn't find them anywhere:</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><a href="/en/verhinderdata/">Verhinderdata</a> takes your unavailable dates from your calendar.</li><li><a href="/en/afstanden/">Afstanden</a> gives you the postcode and kilometres for your legal aid claim.</li><li><a href="/en/qrfactuur/">QRfactuur</a> puts a payment QR code on your invoice.</li><li><a href="https://ritlog.com/en/">RitLog</a> keeps track of your trips.</li></ul>
+<p>A good practice management system is the foundation. But you save time with the small things.</p>`
+  },
+
+  {
+    date: "2027-01-02",
+    slug: "qr-code-on-invoice",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "With a payment QR code on your invoice, your client doesn't have to type anything. Scan, confirm, done.",
+    type: "blog",
+    icon: "/blog/icons/qrfactuur.png",
+    title: "A QR code on your invoice: your client pays with one scan",
+    body: `<p>For your client, paying an invoice usually means typing the account number, the amount and the reference into the banking app. That takes effort, and with one typo the payment doesn't come through properly.</p>
+<p>A payment QR code solves that. Your client opens the banking app, scans the code, and everything is filled in correctly: your account number, your name, the amount and the invoice number. All they have to do is confirm.</p>
+<p><strong>How does it work?</strong></p>
+<p>The QR code follows a European standard for bank transfers. Most Dutch banking apps can read it, including ING, Rabobank, ABN AMRO, SNS, ASN, RegioBank, bunq, Knab and Triodos.</p>
+<p><strong>How to put one on your invoice</strong></p>
+<p>You can do this with <a href="/en/qrfactuur/">QRfactuur</a>, a free Mac app I made:</p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Drag your invoice PDF into the window.</li><li>The app reads the amount and the invoice number from the PDF.</li><li>Choose the corner where the QR code goes.</li><li>Save the invoice as a PDF, with the QR code on it.</li></ol>
+<p>Everything happens on your Mac. Your invoices don't go anywhere.</p>
+<p><strong>It also works the other way round</strong></p>
+<p>Did you receive an invoice yourself? QRfactuur reads the account number, the amount and the reference from the PDF and turns them into a QR code. You scan it with your own banking app. The app checks the account number for errors, so a misread digit stands out. You always confirm the payment itself in your banking app.</p>
+<p>The easier paying is, the sooner you get paid.</p>`
+  },
+
+  {
+    date: "2027-01-02",
+    slug: "unavailable-dates",
+    topic: "uren",
+    platform: "beide",
+    intro: "Unavailable dates (verhinderdata) are the days on which you as a lawyer can't attend. The problem isn't submitting them, it's working them out.",
+    type: "blog",
+    icon: "/blog/icons/verhinderdata.png",
+    title: "Unavailable dates: what are they, and how do you share them quickly?",
+    body: `<p>Unavailable dates, verhinderdata in Dutch, are the days on which you as a lawyer can't attend, for example because you already have a hearing, are on holiday or have a fixed day off. Courts ask for them, so that a hearing can be scheduled on a day when you can be there too.</p>
+<p>The problem isn't submitting them. The problem is working them out.</p>
+<p><strong>This is how it usually goes</strong></p>
+<p>You open your calendar, leaf a few months ahead and write down which days are full. Then you turn that into a list, in a letter or an email. It takes a quarter of an hour every time, and it's easy to miss one.</p>
+<p><strong>This is how it can be faster</strong></p>
+<p>With <a href="/en/verhinderdata/">Verhinderdata</a>, a free app for Mac and iPhone that I made:</p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Choose a period, for example the next three months.</li><li>The app reads your calendar and lists all days with appointments.</li><li>Consecutive days become one block, for example "3 to 7 March".</li><li>Copy the overview and paste it into your letter or email.</li></ol>
+<p>You can also set which calendars count, which appointments don't (for example everything with "lunch" in the title) and which weekdays are always off.</p>
+<p><strong>For the whole office</strong></p>
+<p>Does your secretary keep track of the unavailable dates of several lawyers? Then you add everyone with their own calendars. You fetch them in one go, for one lawyer, for everyone or for a combination. For each date you see who can't make it.</p>
+<p>The app works with the calendars on your Mac, including Outlook. Everything stays on your own device.</p>`
+  },
+
+  {
+    date: "2027-01-02",
+    slug: "tracking-billable-hours",
+    topic: "uren",
+    platform: "beide",
+    intro: "Almost every lawyer records fewer hours than they work. Three ways to leave less on the table.",
+    type: "blog",
+    icon: "/blog/icons/timing.png",
+    title: "Tracking billable hours: how to leave less on the table",
+    body: `<p>Almost every lawyer records fewer hours than they work. Not because they don't work hard, but because they don't write it down right away. A ten-minute phone call, an email in between, a document you quickly read through. By the end of the day you no longer remember.</p>
+<p>Three ways that work.</p>
+<p><strong>1. Record it right away</strong></p>
+<p>The best way, and the hardest. Do you work in a practice management system with an app on your phone? Then record your time right after a meeting or hearing, while still in the hallway. Twenty seconds now saves ten minutes of searching later.</p>
+<p><strong>2. Let your computer keep track</strong></p>
+<p>An app such as <a href="/en/blog/timing-billable-hours/">Timing</a> keeps track on your Mac of which documents, emails and websites you work on. At the end of the day you see a timeline and assign the blocks to your case files. No timers you forget to start or stop.</p>
+<p><strong>3. A fixed moment every day</strong></p>
+<p>Set a reminder for five o'clock: record your hours. Five minutes, every day. Go through your calendar, your sent mail and your call history. Almost everything you did is in there.</p>
+<p><strong>What doesn't work</strong></p>
+<p>Reconstructing everything at the end of the week or the month. You forget the small things, and those are exactly what adds up. Ten minutes a day easily becomes forty hours by the end of the year.</p>`
+  },
+
+  {
+    date: "2027-01-02",
+    slug: "distance-between-postcodes",
+    topic: "uren",
+    platform: "Mac",
+    intro: "For a claim with the Dutch Legal Aid Board you need the postcode and sometimes the kilometres. That can be faster than looking it up every time.",
+    type: "blog",
+    icon: "/blog/icons/afstanden.png",
+    title: "Calculating the distance between two postcodes, for your claim",
+    body: `<p>If you claim a criminal case or duty case with the Legal Aid Board (Raad voor Rechtsbijstand), you need the postcode of the location. For a duty case, also the kilometres from your office to that location. You look that up again every time: the address of the police station, the postcode, and then a route planner for the distance.</p>
+<p>That can be faster.</p>
+<p><strong>With Afstanden it's in your menu bar</strong></p>
+<a href="/en/afstanden/">Afstanden</a> is a free Mac app I made for exactly this:
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Click the icon in your menu bar.</li><li>Type a name, place or abbreviation, such as CZO or APU.</li><li>You immediately see the postcode and the driving distance from your office.</li><li>Click it, and it's on your clipboard. Paste it into your claim on Mijn RvR.</li></ol>
+<p><strong>All locations are already in it</strong></p>
+<p>With one tap you download complete lists:</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>the Supreme Court, all district courts, courts of appeal, subdistrict locations and public prosecutor's offices;</li><li>all prisons, juvenile institutions and forensic psychiatric centres;</li><li>all police stations in the Netherlands.</li></ul>
+<p>The app then calculates the distances from your office address, via Apple Maps. You can also add your own locations and give locations your own search terms.</p>
+<p><strong>Do you drive a lot for work?</strong></p>
+<p>Then <a href="https://ritlog.com/en/">RitLog</a> might be something for you too. It lets you keep track of your trips on your iPhone, with odometer readings and allowance.</p>`
+  },
+
+  {
     date: "2027-01-01",
     slug: "a-good-2027",
     topic: "achtergrond",
@@ -601,7 +710,7 @@ var POSTS = [
     intro: "Swish lets you manage windows with simple swipe gestures on your trackpad.",
     type: "tip",
     app: "Swish",
-    icon: "/blog/icons/swish.png",
+    icon: "/blog/icons/swish-tegel.png",
     link: "https://highlyopinionated.co/swish/",
     title: "Swish: arrange windows with trackpad gestures",
     body: `<p>Swish lets you manage windows with simple swipe gestures on your trackpad. Swipe two fingers across a window's title bar to the left, and it neatly takes the left half of your screen; up for full screen; down to minimize. You no longer have to hunt for buttons.</p>

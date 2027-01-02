@@ -13,7 +13,7 @@ for(const l of['nl','en']){const h=fs.readFileSync(path.join(R,l==='en'?'en/blog
   nav[l]=h.match(/<nav>[\s\S]*?<\/nav>/)[0];voet[l]=h.match(/<footer>[\s\S]*?<\/footer>/)[0]}
 const links=[];
 for(const l of['nl','en'])for(const p of P[l]){
-  const a=l==='en'?'nl':'en',ander=P[a].find(x=>x.date===p.date),x=X[l],e=B.esc;
+  const a=l==='en'?'nl':'en',ander=P[a].filter(x=>x.date===p.date)[P[l].filter(x=>x.date===p.date).indexOf(p)],x=X[l],e=B.esc;
   for(const v of['slug','topic','platform','intro'])if(!p[v]&&!(v==='platform'&&p.topic==='achtergrond'))throw Error(`"${p.title}" mist het veld ${v}`);
   if(!ander)throw Error(`Geen ${a}-versie met datum ${p.date}`);
   const pad=B.T[l].base+p.slug+'/',url=SITE+pad,apad=B.T[a].base+ander.slug+'/';

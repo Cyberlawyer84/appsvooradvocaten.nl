@@ -336,6 +336,115 @@ var POSTS = [
   },
 
   {
+    date: "2027-01-02",
+    slug: "software-voor-advocaten",
+    topic: "achtergrond",
+    platform: "beide",
+    intro: "Wie zoekt naar software voor advocaten, vindt vooral grote pakketten. Die zijn nodig, maar ze zijn maar een deel van het verhaal.",
+    type: "blog",
+    title: "Welke software heeft een advocaat nodig?",
+    body: `<p>Wie zoekt naar software voor advocaten, vindt vooral grote pakketten. Die zijn nodig, maar ze zijn maar een deel van het verhaal. Het werk van een advocaat bestaat uit honderden kleine handelingen per week, en daar helpt een pakket vaak niet bij.</p>
+<p>Ik deel het op in twee lagen.</p>
+<p><strong>De basis: een praktijkpakket</strong></p>
+<p>Dossiers, tijdschrijven, declareren, je relaties. Dat heb je graag in één systeem, vooral als je kantoor er samen in werkt. Let bij de keuze vooral op twee dingen:</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Werkt het op je telefoon?</strong> Niet alleen "er is een app", maar: kun je onderweg een dossier openen, een stuk lezen en je uren schrijven? Helaas zijn veel van de mobiele apps van veelgebruikte softwarepakketten geen uitblinkers.</li><li><strong>Past het bij jouw rechtsgebied?</strong> Een pakket voor de hele advocatuur is niet hetzelfde als een pakket voor jouw praktijk. Vraag naar de dingen die jij elke dag doet.</li></ul>
+<p><strong>De laag erboven: kleine gereedschappen</strong></p>
+<p>Hier win je de meeste tijd, en het kost weinig of niets.</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><strong>Standaardteksten.</strong> Typ een paar letters en er staat een hele alinea. Dat kan met <a href="/blog/tekstvervanging-macos/">Tekstvervanging</a>, dat al in je Mac zit, of bijvoorbeeld met een app als <a href="/blog/atext-standaardteksten/">aText</a>.</li><li><strong>Pdf's.</strong> Samenvoegen, zwartlakken, beveiligen met een wachtwoord. Veel daarvan kan je Mac al zelf: <a href="/blog/pdf-samenvoegen/">pdf's samenvoegen</a>, <a href="/blog/pdf-zwartlakken/">écht zwartlakken</a>, <a href="/blog/pdf-met-wachtwoord/">een pdf met een wachtwoord</a>. Voor meer is er onder meer <a href="/blog/pdf-expert/">PDF Expert</a>.</li><li><strong>Tijdschrijven.</strong> Uren die je niet meteen noteert, ben je kwijt. Je kunt eens kijken naar <a href="/blog/timing-declarabele-uren/">Timing</a>: dat houdt bij waar je aan werkt, zodat je achteraf niets hoeft te reconstrueren.</li><li><strong>Beveiliging.</strong> Vertrouwelijke stukken in de cloud kun je versleutelen met apps zoals <a href="/blog/cryptomator-versleutelen/">Cryptomator</a>. Wachtwoorden bewaar je in de app Wachtwoorden, die al op je Mac en iPhone staat.</li><li><strong>Onderweg.</strong> Een stuk scannen kan met je iPhone, <a href="/blog/documenten-scannen-iphone/">zonder extra app</a>. En met een <a href="/blog/focus/">focus voor de zitting</a> gaat je telefoon vanzelf op stil.</li></ul>
+<p><strong>En een paar die ik zelf bouwde</strong></p>
+<p>Omdat ik ze nergens vond:</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li><a href="/verhinderdata/">Verhinderdata</a> haalt je verhinderde dagen uit je agenda.</li><li><a href="/afstanden/">Afstanden</a> geeft de postcode en kilometers voor je declaratie.</li><li><a href="/qrfactuur/">QRfactuur</a> zet een betaal-QR op je factuur.</li><li><a href="https://ritlog.com">RitLog</a> houdt je ritten bij.</li></ul>
+<p>Een goed pakket is de basis. Maar de tijd win je met de kleine dingen.</p>`
+  },
+
+  {
+    date: "2027-01-02",
+    slug: "qr-code-op-factuur",
+    topic: "documenten",
+    platform: "Mac",
+    intro: "Met een betaal-QR op je factuur hoeft je cliënt niets over te tikken. Scannen, bevestigen, klaar.",
+    type: "blog",
+    icon: "icons/qrfactuur.png",
+    title: "Een QR-code op je factuur: je cliënt betaalt in één scan",
+    body: `<p>Een factuur betalen betekent voor je cliënt meestal: het rekeningnummer, het bedrag en het kenmerk overtikken in de bankapp. Dat kost moeite, en één tikfout en de betaling komt niet goed binnen.</p>
+<p>Een betaal-QR lost dat op. Je cliënt opent de bankapp, scant de code, en alles staat goed ingevuld: je rekeningnummer, je naam, het bedrag en het factuurnummer. Hij hoeft alleen nog te bevestigen.</p>
+<p><strong>Hoe werkt het?</strong></p>
+<p>De QR-code volgt een Europese standaard voor overschrijvingen. De meeste Nederlandse bankapps kunnen hem lezen, waaronder ING, Rabobank, ABN AMRO, SNS, ASN, RegioBank, bunq, Knab en Triodos.</p>
+<p><strong>Zo zet je hem op je factuur</strong></p>
+<p>Dat kan met <a href="/qrfactuur/">QRfactuur</a>, een gratis app die ik voor de Mac heb gemaakt:</p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Sleep je factuur-pdf in het venster.</li><li>De app leest het bedrag en het factuurnummer uit de pdf.</li><li>Kies in welke hoek de QR-code komt.</li><li>Bewaar de factuur als pdf, met de QR erop.</li></ol>
+<p>Alles gebeurt op je Mac. Je facturen gaan nergens heen.</p>
+<p><strong>Het werkt ook andersom</strong></p>
+<p>Krijg je zelf een factuur? Dan leest QRfactuur het rekeningnummer, het bedrag en het kenmerk uit de pdf en maakt er een QR-code van. Die scan je met je eigen bankapp. De app controleert het rekeningnummer op fouten, zodat een verkeerd gelezen cijfer opvalt. De betaling zelf bevestig je altijd in je bankapp.</p>
+<p>Hoe makkelijker betalen is, hoe sneller je betaald wordt.</p>`
+  },
+
+  {
+    date: "2027-01-02",
+    slug: "verhinderdata",
+    topic: "uren",
+    platform: "beide",
+    intro: "Verhinderdata zijn de dagen waarop je als advocaat niet kunt. Het probleem is niet het opgeven, maar het uitzoeken.",
+    type: "blog",
+    icon: "icons/verhinderdata.png",
+    title: "Verhinderdata: wat zijn het, en hoe deel je ze snel met anderen?",
+    body: `<p>Verhinderdata zijn de dagen waarop je als advocaat niet kunt, bijvoorbeeld omdat je al een zitting hebt, op vakantie bent of een vaste vrije dag hebt. Rechtbanken vragen erom, zodat een zitting op een dag kan worden gepland waarop jij er ook bij kunt zijn.</p>
+<p>Het probleem is niet het opgeven. Het probleem is het uitzoeken.</p>
+<p><strong>Zo gaat het meestal</strong></p>
+<p>Je opent je agenda, bladert een paar maanden vooruit en schrijft op welke dagen vol zitten. Daarna maak je er een lijstje van, in een brief of een e-mail. Dat kost elke keer een kwartier, en je mist er makkelijk een.</p>
+<p><strong>Zo kan het sneller</strong></p>
+<p>Met <a href="/verhinderdata/">Verhinderdata</a>, een gratis app voor Mac en iPhone die ik heb gemaakt:</p>
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Kies een periode, bijvoorbeeld de komende drie maanden.</li><li>De app leest je agenda en zet alle dagen met afspraken op een rij.</li><li>Aaneengesloten dagen worden één blok, bijvoorbeeld "3 t/m 7 maart".</li><li>Kopieer het overzicht en plak het in je brief of e-mail.</li></ol>
+<p>Je kunt ook instellen welke agenda's meetellen, welke afspraken niet (bijvoorbeeld alles met "lunch" in de titel) en welke weekdagen altijd vrij zijn.</p>
+<p><strong>Voor het hele kantoor</strong></p>
+<p>Houdt het secretariaat de verhinderdata van meerdere advocaten bij? Dan voeg je iedereen toe met de eigen agenda's. Je haalt ze in één keer op, voor één advocaat, voor iedereen of voor een combinatie. Bij elke datum zie je wie er niet kan.</p>
+<p>De app werkt met de agenda's op je Mac, ook met Outlook. Alles blijft op je eigen apparaat.</p>`
+  },
+
+  {
+    date: "2027-01-02",
+    slug: "declarabele-uren-bijhouden",
+    topic: "uren",
+    platform: "beide",
+    intro: "Bijna elke advocaat schrijft minder uren dan hij werkt. Drie manieren om minder te laten liggen.",
+    type: "blog",
+    icon: "icons/timing.png",
+    title: "Declarabele uren bijhouden: zo laat je minder liggen",
+    body: `<p>Bijna elke advocaat schrijft minder uren dan hij werkt. Niet omdat hij niet hard werkt, maar omdat hij het niet meteen opschrijft. Een telefoontje van tien minuten, een mail tussendoor, een stuk dat je even doorleest. Aan het eind van de dag weet je het niet meer.</p>
+<p>Drie manieren die werken.</p>
+<p><strong>1. Meteen schrijven</strong></p>
+<p>De beste manier, en de moeilijkste. Werk je in een praktijkpakket met een app op je telefoon? Schrijf je tijd dan direct na een gesprek of zitting, nog in de gang. Twintig seconden nu scheelt tien minuten zoeken straks.</p>
+<p><strong>2. Laat je computer het bijhouden</strong></p>
+<p>Een app als <a href="/blog/timing-declarabele-uren/">Timing</a> houdt op je Mac bij aan welke documenten, mails en websites je werkt. Aan het eind van de dag zie je een tijdlijn en wijs je de blokken toe aan je dossiers. Geen timers die je vergeet aan of uit te zetten.</p>
+<p><strong>3. Een vast moment per dag</strong></p>
+<p>Zet een herinnering om vijf uur: uren schrijven. Vijf minuten, elke dag. Loop je agenda, je verzonden mail en je belgeschiedenis langs. Daar staat bijna alles wat je deed.</p>
+<p><strong>Wat niet werkt</strong></p>
+<p>Aan het eind van de week of de maand alles reconstrueren. Je vergeet de kleine dingen, en juist die tellen op. Tien minuten per dag is aan het eind van het jaar al gauw veertig uur.</p>`
+  },
+
+  {
+    date: "2027-01-02",
+    slug: "afstand-postcodes-berekenen",
+    topic: "uren",
+    platform: "Mac",
+    intro: "Voor een declaratie bij de Raad voor Rechtsbijstand heb je de postcode en soms de kilometers nodig. Dat kan sneller dan elke keer opzoeken.",
+    type: "blog",
+    icon: "icons/afstanden.png",
+    title: "De afstand tussen twee postcodes berekenen, voor je declaratie",
+    body: `<p>Declareer je een strafzaak of piketzaak bij de Raad voor Rechtsbijstand, dan heb je de postcode van de locatie nodig. Bij een piketzaak ook de kilometers van je kantoor naar die locatie. Dat zoek je elke keer opnieuw op: het adres van het politiebureau, de postcode, en dan een routeplanner voor de afstand.</p>
+<p>Dat kan sneller.</p>
+<p><strong>Met Afstanden staat het in je menubalk</strong></p>
+<a href="/afstanden/">Afstanden</a> is een gratis app voor de Mac die ik hiervoor heb gemaakt:
+<ol style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>Klik op het icoon in je menubalk.</li><li>Typ een naam, plaats of afkorting, zoals CZO of APU.</li><li>Je ziet meteen de postcode en de rij-afstand vanaf je kantoor.</li><li>Klik erop, en het staat op je klembord. Plak het in je declaratie op Mijn RvR.</li></ol>
+<p><strong>Alle locaties staan er al in</strong></p>
+<p>Met één tik haal je complete lijsten binnen:</p>
+<ul style="margin:0 0 1rem 1.3rem;color:var(--t2);font-size:0.95rem;line-height:1.75"><li>de Hoge Raad, alle rechtbanken, gerechtshoven, kantonlocaties en parketten;</li><li>alle PI's, JJI's en FPC's;</li><li>alle politiebureaus van Nederland.</li></ul>
+<p>Daarna rekent de app de afstanden uit vanaf jouw kantooradres, via Apple Kaarten. Je kunt ook eigen locaties toevoegen en locaties eigen zoektermen geven.</p>
+<p><strong>Rij je veel voor je werk?</strong></p>
+<p>Dan is <a href="https://ritlog.com">RitLog</a> misschien ook iets voor je. Daarmee houd je je ritten bij op je iPhone, met kilometerstanden en vergoeding.</p>`
+  },
+
+  {
     date: "2027-01-01",
     slug: "een-goed-2027",
     topic: "achtergrond",
@@ -601,7 +710,7 @@ var POSTS = [
     intro: "Swish laat je vensters beheren met simpele veegbewegingen op je trackpad.",
     type: "tip",
     app: "Swish",
-    icon: "icons/swish.png",
+    icon: "icons/swish-tegel.png",
     link: "https://highlyopinionated.co/swish/",
     title: "Swish: vensters ordenen met trackpad-gebaren",
     body: `<p>Swish laat je vensters beheren met simpele veegbewegingen op je trackpad. Veeg met twee vingers over de titelbalk van een venster naar links, en het neemt netjes de linkerhelft van je scherm in; naar boven voor schermvullend; naar beneden om te minimaliseren. Je hoeft geen knopjes meer te zoeken.</p>
