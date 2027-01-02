@@ -184,6 +184,41 @@
   </url>
   <!-- blog:begin -->
   <url>
+    <loc>https://appsvooradvocaten.nl/blog/software-voor-advocaten/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/software-voor-advocaten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/software-for-lawyers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/software-voor-advocaten/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/qr-code-op-factuur/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/qr-code-op-factuur/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/qr-code-on-invoice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/qr-code-op-factuur/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/verhinderdata/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/verhinderdata/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/unavailable-dates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/verhinderdata/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/declarabele-uren-bijhouden/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/declarabele-uren-bijhouden/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/tracking-billable-hours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/declarabele-uren-bijhouden/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/blog/afstand-postcodes-berekenen/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/afstand-postcodes-berekenen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/distance-between-postcodes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/afstand-postcodes-berekenen/"/>
+  </url>
+  <url>
     <loc>https://appsvooradvocaten.nl/blog/een-goed-2027/</loc>
     <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/een-goed-2027/"/>
@@ -201,7 +236,7 @@
     <loc>https://appsvooradvocaten.nl/blog/maccy-klembordgeschiedenis/</loc>
     <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/maccy-klembordgeschiedenis/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/setting-up-a-new-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/maccy-clipboard-history/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/maccy-klembordgeschiedenis/"/>
   </url>
   <url>
@@ -394,6 +429,41 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/welkom/"/>
   </url>
   <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/software-for-lawyers/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/software-voor-advocaten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/software-for-lawyers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/software-voor-advocaten/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/qr-code-on-invoice/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/qr-code-op-factuur/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/qr-code-on-invoice/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/qr-code-op-factuur/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/unavailable-dates/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/verhinderdata/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/unavailable-dates/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/verhinderdata/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/tracking-billable-hours/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/declarabele-uren-bijhouden/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/tracking-billable-hours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/declarabele-uren-bijhouden/"/>
+  </url>
+  <url>
+    <loc>https://appsvooradvocaten.nl/en/blog/distance-between-postcodes/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/afstand-postcodes-berekenen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/distance-between-postcodes/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/afstand-postcodes-berekenen/"/>
+  </url>
+  <url>
     <loc>https://appsvooradvocaten.nl/en/blog/a-good-2027/</loc>
     <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/een-goed-2027/"/>
@@ -410,9 +480,9 @@
   <url>
     <loc>https://appsvooradvocaten.nl/en/blog/maccy-clipboard-history/</loc>
     <lastmod>2026-12-28</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/nieuwe-mac-instellen/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://appsvooradvocaten.nl/blog/maccy-klembordgeschiedenis/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://appsvooradvocaten.nl/en/blog/maccy-clipboard-history/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/nieuwe-mac-instellen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://appsvooradvocaten.nl/blog/maccy-klembordgeschiedenis/"/>
   </url>
   <url>
     <loc>https://appsvooradvocaten.nl/en/blog/shottr-screenshots/</loc>
