@@ -72,3 +72,15 @@
   .doc .scan{display:none} .qrc i.z{opacity:1}
   .rl-auto{offset-distance:100%} .rl-spoor{stroke-dashoffset:0} .rl-teller{--km:27}
 }
+
+/* Donkere modus */
+@media (prefers-color-scheme:dark){
+  /* Bewegende app-kaarten op de homepage */
+  .tn-vd{background:#1f2a24}.tn-af{background:#2c2519}.tn-qr{background:#23272b}.tn-rl{background:#29242d}.tn-mv{background:#27231d}
+  .kal,.vd-uit,.af-zoek,.doc,.rl-teller{background:#332d26}
+  .kal-r i{background:#3d362d}
+  @keyframes vdVak{0%,4%{background:#3d362d;transform:none}9%{background:var(--acc);transform:scale(1.25)}13%,84%{background:var(--acc);transform:none}92%,100%{background:#3d362d}}
+  .doc i{background:#4b4337}.doc i.g{background:#46525c}
+  .qrc i.z{background:#2a2620}
+  .rl-auto{border-color:#1b1814}
+}

@@ -94,3 +94,16 @@ a.bl-o:hover{text-decoration:underline}
 }
 @media(prefers-reduced-motion:reduce){.bl *{transition:none!important}.bl-k:hover,.bl-uit:hover,.bl-k:hover img,.bl-uit:hover img{transform:none!important}.bl-ic *{animation:none!important}}
 @media(max-width:768px){.bl{padding-top:2rem}}
+
+/* Donkere modus */
+@media (prefers-color-scheme:dark){
+  /* Blog */
+  .bl-vlak{background:color-mix(in srgb,var(--k) 24%,#1e1b17)}
+  .bl-o,.bl-ond .bl-ic{color:color-mix(in srgb,var(--k) 45%,#f3ede2)}
+  .bl-ond button[aria-pressed=true]{background:var(--t1);border-color:var(--t1);color:#1b1814}
+  .bl-ond button[aria-pressed=true] .bl-ic{color:#1b1814}
+  .bl-ond button[aria-pressed=true] span{color:#5f5547}
+  .bl-seg{background:#2d2822}
+  .bl-seg button[aria-pressed=true]{background:#3d362d}
+  .bl-ond button:not([aria-pressed=true]):hover,.bl-meer:hover,.bl-deel a:hover,.bl-deel button:hover{border-color:#6b5f4e}
+}

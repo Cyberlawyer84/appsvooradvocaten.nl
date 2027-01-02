@@ -149,3 +149,22 @@ footer{padding:3rem 2rem;border-top:1px solid var(--brd)}
   section{padding:3.5rem 1.5rem}
   .carousel{max-width:100%}
 }
+
+/* ---------- Donkere modus (volgt de instelling van je Mac of iPhone) ---------- */
+:root{color-scheme:light dark}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#1b1814;--card:#25211c;--card-h:#2d2822;--brd:#3a332a;--brd-g:#4b4337;
+    --t1:#efe8db;--t2:#bdb2a1;--t3:#8c8171;
+    --acc:#6bb892;--acc2:#7cc7a1;--acc-s:rgba(107,184,146,0.14);--acc-g:rgba(107,184,146,0.28);
+    --amber:#e8a544;--red:#d9785e;
+  }
+  nav{background:rgba(27,24,20,0.85)}
+  .cta{background:#2f7a57}
+  .cta.soon{background:var(--card)}
+  .alt,.pbadge.blog{background:#211d18}
+  .win{background:#2a251f;box-shadow:0 24px 70px rgba(0,0,0,0.45)}
+  .win-bar{background:linear-gradient(180deg,#342e27,#2a251f)}
+  .win .ph{background:repeating-linear-gradient(45deg,#26221c,#26221c 12px,#2c2721 12px,#2c2721 24px)}
+  html .new-pill b{background:#2f7a57}
+}

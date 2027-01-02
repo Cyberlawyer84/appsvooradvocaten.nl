@@ -2,7 +2,7 @@
    en werkt de sitemap bij. Opnieuw uitvoeren na elke wijziging in posts.js:
      node blog/maak-paginas.js                                                        */
 const fs=require('fs'),path=require('path'),vm=require('vm'),B=require('./blog.js');
-const R=path.join(__dirname,'..'),SITE='https://appsvooradvocaten.nl',VERSIE=4;
+const R=path.join(__dirname,'..'),SITE='https://appsvooradvocaten.nl',VERSIE=5;
 const lees=f=>{const c={};vm.createContext(c);vm.runInContext(fs.readFileSync(path.join(R,f),'utf8'),c);return c.POSTS};
 const P={nl:lees('blog/posts.js'),en:lees('en/blog/posts.js')};
 const X={
@@ -51,7 +51,7 @@ for(const l of['nl','en'])for(const p of P[l]){
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css?v=7">
+  <link rel="stylesheet" href="/style.css?v=8">
   <link rel="stylesheet" href="/blog/blog.css?v=${VERSIE}">
   <script type="application/ld+json">${ld}</script>
 </head>

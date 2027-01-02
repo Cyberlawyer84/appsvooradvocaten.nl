@@ -24,3 +24,9 @@
 .jr b{font-weight:600;line-height:1.2em;height:1.2em}
 @keyframes omklap{to{transform:translateY(-1.2em)}}
 @media (prefers-reduced-motion:reduce){.snoer .lamp,.feestgroet,.jr{animation:none!important;opacity:1}.jr{transform:translateY(-1.2em)}.sneeuw{display:none}}
+
+/* Donkere modus */
+@media (prefers-color-scheme:dark){
+  /* Feestdagen */
+  .feestgroet{background:var(--card)}
+}
